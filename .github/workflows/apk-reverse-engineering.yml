@@ -1,0 +1,86 @@
+name: APK Reverse Engineering
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Release tag containing original.apk and mod-referace.apk"
+        required: true
+        default: "v1.0.0-beta.1"
+      commit_generated_sources:
+        description: "Commit generated source in size-limited batches to reverse-engineering branch"
+        required: true
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: apk-reverse-engineering
+  cancel-in-progress: false
+jobs:
+  decompile-and-compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - name: Checkout analysis branch
+        uses: actions/checkout@v4
+        with:
+          ref: reverse-engineering
+          fetch-depth: 0
+          persist-credentials: true
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y openjdk-17-jdk unzip zip python3 git
+      - name: Download APKs from release
+        env:
+          GH_TOKEN: \${{ github.token }}
+          RELEASE_TAG: \${{ inputs.release_tag }}
+        run: |
+          mkdir -p work/input
+          gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "original.apk" --pattern "mod-referace.apk" --dir work/input
+          test -s work/input/original.apk
+          test -s work/input/mod-referace.apk
+          sha256sum work/input/*.apk | tee work/apk-sha256.txt
+      - name: Install JADX and APKTool
+        run: |
+          mkdir -p tools
+          curl -fL --retry 3 https://github.com/skylot/jadx/releases/download/v1.5.1/jadx-1.5.1.zip -o tools/jadx.zip
+          unzip -q tools/jadx.zip -d tools/jadx
+          curl -fL --retry 3 https://github.com/iBotPeaches/Apktool/releases/download/v2.11.1/apktool_2.11.1.jar -o tools/apktool.jar
+          printf '#!/usr/bin/env bash\nexec java -jar "%s/tools/apktool.jar" "$@"\n' "$GITHUB_WORKSPACE" > tools/apktool
+          chmod +x tools/apktool
+          echo "$GITHUB_WORKSPACE/tools/jadx/bin" >> "$GITHUB_PATH"
+          echo "$GITHUB_WORKSPACE/tools" >> "$GITHUB_PATH"
+      - name: Decompile both APKs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p reverse-engineering/generated/{original,mod,analysis}
+          export PATH="$GITHUB_WORKSPACE/tools/jadx/bin:$GITHUB_WORKSPACE/tools:$PATH"
+          jadx --version
+          apktool --version
+          jadx --show-bad-code --decompilation-mode auto -d reverse-engineering/generated/original/source work/input/original.apk 2>&1 | tee reverse-engineering/generated/analysis/original-jadx.log
+          apktool d -f -o reverse-engineering/generated/original/resources work/input/original.apk 2>&1 | tee reverse-engineering/generated/analysis/original-apktool.log
+          jadx --show-bad-code --decompilation-mode auto -d reverse-engineering/generated/mod/source work/input/mod-referace.apk 2>&1 | tee reverse-engineering/generated/analysis/mod-jadx.log
+          apktool d -f -o reverse-engineering/generated/mod/resources work/input/mod-referace.apk 2>&1 | tee reverse-engineering/generated/analysis/mod-apktool.log
+          cp work/apk-sha256.txt reverse-engineering/generated/analysis/
+          printf 'Release tag: %s\nGenerated: %s\n' "$RELEASE_TAG" "$(date -u +%FT%TZ)" > reverse-engineering/generated/README.md
+          echo 'JADX/APKTool output is reconstructed decompilation, not original developer source.' >> reverse-engineering/generated/README.md
+      - name: Build structural comparison report
+        run: |
+          python3 scripts/compare_apks.py reverse-engineering/generated/original reverse-engineering/generated/mod reverse-engineering/generated/analysis/comparison.json
+          python3 scripts/compare_apks.py --summary reverse-engineering/generated/analysis/comparison.json > reverse-engineering/generated/analysis/comparison-summary.md
+      - name: Commit generated source in safe batches
+        if: inputs.commit_generated_sources
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 scripts/commit_generated_batches.py reverse-engineering/generated
+      - name: Upload complete analysis as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: gta-v-apk-reverse-engineering
+          path: reverse-engineering/generated/
+          if-no-files-found: error
+          compression-level: 6
+          retention-days: 30

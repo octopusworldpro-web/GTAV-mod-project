@@ -19,6 +19,7 @@ if not root.is_dir():
 replacements = {
     '"NS Trainer"': '"OmegA Mod"',
     '"NS Trainer Files"': '"OmegA Mod Files"',
+    '"NS Trainer Files"': '"OmegA Mod Files"',
     '"Not an exposed NS Trainer document"': '"Not an exposed OmegA Mod document"',
     '"NS Speedometer"': '"OM Speedometer"',
     '"NS Wanted Lighting"': '"OM Wanted Lighting"',
@@ -27,6 +28,14 @@ replacements = {
     '"Could not prepare NS gameconfig"': '"Could not prepare OM gameconfig"',
     # Compact badge shown in the floating notification/banner.
     '"NS"': '"OM"',
+    "NS Trainer Files": "OmegA Mod Files",
+    "NS Trainer": "OmegA Mod",
+    "NS Speedometer": "OM Speedometer",
+    "NS Wanted Lighting": "OM Wanted Lighting",
+    "NS SERVICE": "OM SERVICE",
+    "Custom NS": "Custom OM",
+    "Could not prepare NS gameconfig": "Could not prepare OM gameconfig",
+    "Not an exposed NS Trainer document": "Not an exposed OmegA Mod document",
 }
 
 extensions = {".java", ".smali", ".xml"}

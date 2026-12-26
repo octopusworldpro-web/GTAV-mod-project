@@ -19,6 +19,21 @@ Updated base and old reference were unpacked from the successful reverse-enginee
 - `libshv.so` exports JNI methods for `com.thegwchr.fuzzy.GTAVNativeActivity`, including the online-lock query. `libnsspeednative.so` exports JNI methods for `com.openiv.gtavloader.NSNativeSpeed`.
 - Updated and reference `libgtav.so` binaries differ. Updated `libgtav.so` must never be replaced.
 
+## Trainer merge gate — current blocker
+
+A reproducible static gate is now available at `scripts/audit_trainer_merge.py`. It compares the decoded Updated APK against the reference before any class/resource merge.
+
+Verified against the staged APK decodes:
+
+- Reference Trainer package contains 258 Smali classes; 0 are currently present in Updated.
+- The reference `NSMenuService` has 106 direct missing Trainer-package class dependencies in Updated.
+- Updated `GTAVNativeActivity` is missing all 7 methods expected by the old Trainer bridge: `getStorySafeState`, `trainerWindowManager`, `shvEngineReady`, `shvOnlineLocked`, `shvQueue`, `shvReply`, and `shvTickCount`.
+- Reference manifest declares `NSMenuService`; Updated manifest does not.
+- Reference contains `NSBanner`; Updated does not.
+- Audit gate result: **FAIL**. The integration is not complete and the old service must not be copied or launched as-is.
+
+The missing native methods cannot safely be recreated as active game controls without a verified Updated-version adapter. Any eventual UI-only port must fail closed for game-changing actions, preserve online lock, and keep Story/Sandbox save paths isolated. The merge gate must pass before the integration step can be marked complete.
+
 ## Unsafe legacy behavior excluded
 
 - Reference `NSFileAccess.apply()` scans user/game directories and changes read/write permissions on selected save/config files. Do not port it.

@@ -1,0 +1,38 @@
+name: OmegA safety tests
+
+on:
+  push:
+    branches: [omega-integration-work]
+    paths:
+      - "omega-port/src/**"
+      - ".github/workflows/omega-safety-tests.yml"
+  pull_request:
+    paths:
+      - "omega-port/src/**"
+      - ".github/workflows/omega-safety-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  safety-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Compile safety layer and tests
+        run: |
+          mkdir -p build/omega-test-classes
+          javac -Xlint:all -Werror -d build/omega-test-classes \
+            omega-port/src/main/java/com/omega/gtavmod/TrainerLaunchPolicy.java \
+            omega-port/src/main/java/com/omega/gtavmod/SandboxSaveIsolation.java \
+            omega-port/src/main/java/com/omega/gtavmod/NativeTrainerBridge.java \
+            omega-port/src/test/java/com/omega/gtavmod/OmegAIntegrationSelfTest.java
+      - name: Run safety tests
+        run: java -cp build/omega-test-classes com.omega.gtavmod.OmegAIntegrationSelfTest

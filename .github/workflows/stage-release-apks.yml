@@ -1,6 +1,7 @@
 name: Stage release APKs for OmegA integration
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main

@@ -13,10 +13,11 @@ Updated base and old reference were unpacked from the successful reverse-enginee
 
 - Reference contains 258 Smali classes under `com.openiv.gtavloader`.
 - Updated manifest has no Trainer service declaration; reference declares `com.openiv.gtavloader.NSMenuService` in process `:game`.
-- Updated `GTAVNativeActivity` must retain its JNI identity. Trainer bridge calls into this activity for the game window manager.
-- Reference Trainer depends on `com.thegwchr.fuzzy.NSHistory` and `NSFileAccess`, both absent from Updated.
+- Reference Trainer calls into `com.thegwchr.fuzzy.GTAVNativeActivity` for its game window manager and native bridge.
+- Reference Trainer depends on `NSHistory.exit(Context)` and `NSFileAccess.apply/file/path`; these classes are absent from Updated.
 - Reference includes `libshv.so`, `libnsspeednative.so`, and `libopeniv.so`; Updated does not.
-- The Updated and reference `libgtav.so` binaries differ. Updated `libgtav.so` must never be replaced.
+- `libshv.so` exports JNI methods for `com.thegwchr.fuzzy.GTAVNativeActivity`, including the online-lock query. `libnsspeednative.so` exports JNI methods for `com.openiv.gtavloader.NSNativeSpeed`.
+- Updated and reference `libgtav.so` binaries differ. Updated `libgtav.so` must never be replaced.
 
 ## Unsafe legacy behavior excluded
 
@@ -24,6 +25,13 @@ Updated base and old reference were unpacked from the successful reverse-enginee
 - Reference `NSApplication` performs a one-time import of bundled saves. Do not port it.
 - Old Trainer startup is not mode-gated. Do not copy that behavior.
 - No online lock, signature/native integrity check, or game protection bypass.
+
+## Compatibility shims added
+
+- `omega-port/compat/src/main/java/com/thegwchr/fuzzy/NSFileAccess.java`: no-op implementations for legacy calls; no directory scan or chmod.
+- `omega-port/compat/src/main/java/com/thegwchr/fuzzy/NSHistory.java`: no-op exit hook; no history deletion or rewrite.
+
+These are source shims only and have not yet been injected into the APK.
 
 ## Existing safety scaffold
 
@@ -33,4 +41,4 @@ Updated base and old reference were unpacked from the successful reverse-enginee
 
 ## Current completion state
 
-The APK binaries are available and static port analysis is complete. Trainer integration into Updated is still in progress: no modified APK has been built, signed, installed, or gameplay-tested. Next work is a controlled class/resource/native merge, safe compatibility shims, mode-gated service startup, and DEX/resource/native verification. Signing credentials exposed in the public repository must be rotated and kept outside the repository before release.
+APK binaries are available and static port analysis is complete. Safe legacy compatibility shims are committed. Trainer integration into Updated is still in progress: no modified APK has been built, signed, installed, or gameplay-tested. Next work is a controlled class/resource/native merge, JNI compatibility, mode-gated service startup, and DEX/resource/native verification. Signing credentials exposed in the public repository must be rotated and kept outside the repository before release.

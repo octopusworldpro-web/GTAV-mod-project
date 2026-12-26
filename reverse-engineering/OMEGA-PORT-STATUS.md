@@ -31,7 +31,7 @@ Updated base and old reference were unpacked from the successful reverse-enginee
 - Only the compact visual `NS` badge in the floating banner changes to `OM`.
 - All other visible wording remains unchanged, including `NS Trainer`, speedometer, wanted-lighting, service, and file-provider labels.
 - `scripts/apply_omega_branding.py` now performs only the exact standalone badge-literal replacement; package/class/JNI identifiers, preference keys, and file paths are untouched.
-- The visual-only script is committed but has not yet been run in a rebuilt APK.
+- `.github/workflows/build-omega-visual.yml` rebuilds the Updated base APK with only that badge change, verifies the application ID and unchanged `libgtav.so` hashes, then signs and uploads a visual-only APK artifact. This does not integrate the Trainer.
 
 ## Compatibility shims and native gate added
 

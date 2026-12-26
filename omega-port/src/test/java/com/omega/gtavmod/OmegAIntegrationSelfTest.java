@@ -10,6 +10,13 @@ public final class OmegAIntegrationSelfTest {
         check(!TrainerLaunchPolicy.mayStart(TrainerLaunchPolicy.Mode.SANDBOX, true, true), "online denied");
         check(!TrainerLaunchPolicy.mayStart(TrainerLaunchPolicy.Mode.STORY, true, true), "Story online denied");
 
+        TrainerRuntimeGate.BooleanStore defaults = (key, fallback) -> fallback;
+        check(!TrainerRuntimeGate.mayStart(defaults, TrainerLaunchPolicy.Mode.STORY, false), "Story runtime default OFF");
+        check(TrainerRuntimeGate.mayStart(defaults, TrainerLaunchPolicy.Mode.SANDBOX, false), "Sandbox runtime default ON");
+        TrainerRuntimeGate.BooleanStore optedIn = (key, fallback) -> true;
+        check(TrainerRuntimeGate.mayStart(optedIn, TrainerLaunchPolicy.Mode.STORY, false), "Story explicit opt-in");
+        check(!TrainerRuntimeGate.mayStart(optedIn, TrainerLaunchPolicy.Mode.SANDBOX, true), "runtime online deny");
+
         File root = new File(System.getProperty("java.io.tmpdir"), "omega-test-" + System.nanoTime());
         File story = new File(root, "story");
         File sandbox = new File(root, "sandbox");

@@ -26,4 +26,4 @@ The Trainer is **not yet integrated** into the Updated APK. No modified APK has 
 3. Verify `libshv.so` against the Updated engine before enabling native Trainer commands; never overwrite Updated `libgtav.so`.
 4. Merge only required resource symbols using collision-safe remapping; never copy reference `R` values as-is.
 5. Wire explicit mode gating: Story OFF by default, Sandbox ON by default, online always denied.
-6. Build, inspect manifest/DEX/resources/native symbols, sign with a rotated key stored outside the public repository, and test on-device.
+6. Build, inspect manifest/DEX/resources/native symbols, sign with the existing `omega-release` key as explicitly requested; note that this key was exposed in the public repository, so signatures made with it cannot be treated as secure or exclusive, and test on-device.

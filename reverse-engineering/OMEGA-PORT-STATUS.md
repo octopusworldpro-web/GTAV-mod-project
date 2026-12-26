@@ -26,12 +26,15 @@ Updated base and old reference were unpacked from the successful reverse-enginee
 - Old Trainer startup is not mode-gated. Do not copy that behavior.
 - No online lock, signature/native integrity check, or game protection bypass.
 
-## Compatibility shims added
+## Compatibility shims and native gate added
 
 - `omega-port/compat/src/main/java/com/thegwchr/fuzzy/NSFileAccess.java`: no-op implementations for legacy calls; no directory scan or chmod.
 - `omega-port/compat/src/main/java/com/thegwchr/fuzzy/NSHistory.java`: no-op exit hook; no history deletion or rewrite.
+- `omega-port/src/main/java/com/omega/gtavmod/NativeTrainerBridge.java`: fail-closed adapter boundary; no native commands without an installed version-verified adapter.
+- `omega-port/compat/src/main/java/com/openiv/gtavloader/NSNativeSpeed.java`: retains the old class name as an inert stub and no longer loads the unverified JNI library.
+- `omega-port/NATIVE-COMPATIBILITY.md`: documents the ABI gate and release checks.
 
-These are source shims only and have not yet been injected into the APK.
+A local Java test passed for the bridge's default fail-closed behavior. These source shims are not yet injected into the APK.
 
 ## Existing safety scaffold
 
@@ -41,4 +44,4 @@ These are source shims only and have not yet been injected into the APK.
 
 ## Current completion state
 
-APK binaries are available and static port analysis is complete. Safe legacy compatibility shims are committed. Trainer integration into Updated is still in progress: no modified APK has been built, signed, installed, or gameplay-tested. Next work is a controlled class/resource/native merge, JNI compatibility, mode-gated service startup, and DEX/resource/native verification. User has explicitly instructed reuse of the existing `omega-release` signing key. It is present in the public repository and therefore compromised: reuse can preserve update-signature continuity, but cannot provide trustworthy exclusive signing. Do not claim the signature is secure.
+APK binaries are available and static port analysis is complete. Safe legacy compatibility shims and a fail-closed native compatibility boundary are committed; the boundary's Java smoke test passed. Trainer integration into Updated is still in progress: no modified APK has been built, signed, installed, or gameplay-tested. The old native ABI remains unverified and native Trainer actions are deliberately disabled. Next work is the controlled overlay class/resource merge, mode-gated service startup, DEX/resource verification, and device testing. User has explicitly instructed reuse of the existing `omega-release` signing key. It is present in the public repository and therefore compromised: reuse can preserve update-signature continuity, but cannot provide trustworthy exclusive signing. Do not claim the signature is secure.

@@ -29,15 +29,13 @@ jobs:
         with:
           ref: reverse-engineering
 
-      - name: Validate signing secrets
+      - name: Validate private signing files
         shell: bash
-        env:
-          KEYSTORE_B64: ${{ secrets.OMEGA_KEYSTORE_BASE64 }}
-          KEYSTORE_PASSWORD: ${{ secrets.OMEGA_KEYSTORE_PASSWORD }}
         run: |
           set -euo pipefail
-          test -n "$KEYSTORE_B64" || { echo "::error::Add OMEGA_KEYSTORE_BASE64 in repository Actions secrets"; exit 1; }
-          test -n "$KEYSTORE_PASSWORD" || { echo "::error::Add OMEGA_KEYSTORE_PASSWORD in repository Actions secrets"; exit 1; }
+          test -s signing/omega-release.jks
+          test -s signing/keystore-password.txt
+          chmod 600 signing/omega-release.jks signing/keystore-password.txt
 
       - name: Install Android APK signing tools
         run: |
@@ -55,20 +53,17 @@ jobs:
           gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$UNSIGNED_ASSET" --dir work/input
           test -s "work/input/$UNSIGNED_ASSET"
 
-      - name: Decode signing key and sign APK
+      - name: Sign and verify APK
         shell: bash
         env:
-          KEYSTORE_B64: ${{ secrets.OMEGA_KEYSTORE_BASE64 }}
-          KEYSTORE_PASSWORD: ${{ secrets.OMEGA_KEYSTORE_PASSWORD }}
           UNSIGNED_ASSET: ${{ inputs.unsigned_asset }}
         run: |
           set -euo pipefail
-          printf '%s' "$KEYSTORE_B64" | base64 --decode > "$RUNNER_TEMP/omega-mod-release.jks"
-          chmod 600 "$RUNNER_TEMP/omega-mod-release.jks"
-          keytool -list -keystore "$RUNNER_TEMP/omega-mod-release.jks" -storepass "$KEYSTORE_PASSWORD" -alias omega-mod >/dev/null
+          export KEYSTORE_PASSWORD="$(cat signing/keystore-password.txt)"
+          keytool -list -keystore signing/omega-release.jks -storepass "$KEYSTORE_PASSWORD" -alias omega-release >/dev/null
           apksigner sign \
-            --ks "$RUNNER_TEMP/omega-mod-release.jks" \
-            --ks-key-alias omega-mod \
+            --ks signing/omega-release.jks \
+            --ks-key-alias omega-release \
             --ks-pass env:KEYSTORE_PASSWORD \
             --key-pass env:KEYSTORE_PASSWORD \
             --out "work/output/$UNSIGNED_ASSET" \

@@ -1,0 +1,94 @@
+# APK structural comparison
+
+- Original files: 1008
+- Mod files: 1626
+- Only in original: 11
+- Only in mod: 629
+- Same path, different content: 85
+
+## Largest changed files
+- resources/lib/arm64-v8a/libgtav.so — 71099024 → 70910776 bytes
+- source/resources/lib/arm64-v8a/libgtav.so — 71099024 → 70910776 bytes
+- resources/assets/touch/atlas.bin — 42115632 → 23145544 bytes
+- source/resources/assets/touch/atlas.bin — 42115632 → 23145544 bytes
+- source/resources/classes.dex — 554280 → 624520 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity.smali — 446485 → 511113 bytes
+- resources/assets/launcher/background1.jpg — 211484 → 341996 bytes
+- source/resources/assets/launcher/background1.jpg — 211484 → 341996 bytes
+- resources/assets/launcher/background4.jpg — 188839 → 304503 bytes
+- source/resources/assets/launcher/background4.jpg — 188839 → 304503 bytes
+- resources/assets/launcher/background3.jpg — 153075 → 285150 bytes
+- source/resources/assets/launcher/background3.jpg — 153075 → 285150 bytes
+- resources/assets/launcher/background2.jpg — 196238 → 253289 bytes
+- source/resources/assets/launcher/background2.jpg — 196238 → 253289 bytes
+- source/sources/com/thegwchr/fuzzy/LauncherActivity.java — 178517 → 201349 bytes
+- resources/smali/com/thegwchr/fuzzy/TouchOverlay.smali — 153378 → 153277 bytes
+- resources/smali/com/thegwchr/fuzzy/GTAVNativeActivity.smali — 89633 → 104604 bytes
+- source/sources/com/thegwchr/fuzzy/SocialOverlay.java — 99524 → 98974 bytes
+- source/sources/com/thegwchr/fuzzy/TouchOverlay.java — 73771 → 71245 bytes
+- source/sources/com/thegwchr/fuzzy/UpdateActivity.java — 65177 → 65374 bytes
+- source/sources/com/thegwchr/fuzzy/GTAVNativeActivity.java — 49249 → 55790 bytes
+- resources/smali/com/thegwchr/fuzzy/VulkanDrivers.smali — 32454 → 33734 bytes
+- resources/smali/com/thegwchr/fuzzy/CrashReport.smali — 31913 → 31925 bytes
+- source/sources/com/thegwchr/fuzzy/DepotDownloader.java — 26624 → 26674 bytes
+- resources/smali/com/thegwchr/fuzzy/BenchmarkResults.smali — 19983 → 20003 bytes
+- resources/smali/com/thegwchr/fuzzy/AchievementsPage.smali — 17959 → 17989 bytes
+- source/sources/com/thegwchr/fuzzy/Origins.java — 16610 → 16458 bytes
+- source/sources/com/thegwchr/fuzzy/GameImport.java — 15402 → 15491 bytes
+- source/sources/com/thegwchr/fuzzy/Achievements.java — 14497 → 14565 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$86.smali — 13980 → 14030 bytes
+- resources/smali/com/thegwchr/fuzzy/MirrorPicker.smali — 13658 → 13748 bytes
+- source/sources/com/thegwchr/fuzzy/GwscClient.java — 12640 → 12709 bytes
+- source/sources/com/thegwchr/fuzzy/VulkanDrivers.java — 11411 → 12287 bytes
+- source/sources/com/thegwchr/fuzzy/MirrorPicker.java — 10458 → 10608 bytes
+- source/sources/com/thegwchr/fuzzy/SocialToasts.java — 10585 → 10217 bytes
+- source/sources/com/thegwchr/fuzzy/CrashReport.java — 10225 → 10298 bytes
+- resources/smali/com/thegwchr/fuzzy/MirrorPicker$2$1$1.smali — 9794 → 9834 bytes
+- source/sources/com/thegwchr/fuzzy/SocialWatcher.java — 8838 → 8511 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$63.smali — 7754 → 7784 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$98.smali — 7468 → 7375 bytes
+- resources/original/AndroidManifest.xml — 5584 → 7448 bytes
+- source/sources/com/thegwchr/fuzzy/BenchmarkResults.java — 7258 → 7278 bytes
+- source/sources/com/thegwchr/fuzzy/GameRumble.java — 7273 → 7237 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$68.smali — 7246 → 7153 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$70.smali — 7075 → 6992 bytes
+- source/sources/com/thegwchr/fuzzy/AchievementsPage.java — 6772 → 6802 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$32.smali — 6711 → 5361 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$68$1.smali — 5427 → 5231 bytes
+- resources/smali/com/thegwchr/fuzzy/InstallResult.smali — 5383 → 5280 bytes
+- source/sources/com/thegwchr/fuzzy/ReleaseCheck.java — 5370 → 5242 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$20.smali — 5351 → 5278 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$33.smali — 4708 → 5220 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$79.smali — 4852 → 4759 bytes
+- resources/smali/com/thegwchr/fuzzy/MirrorPicker$2.smali — 4829 → 4849 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$101.smali — 4568 → 4485 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$36.smali — 4526 → 4536 bytes
+- source/sources/com/thegwchr/fuzzy/DepotState.java — 4414 → 4483 bytes
+- source/resources/AndroidManifest.xml — 3345 → 4416 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$41.smali — 4408 → 4315 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$94.smali — 4302 → 4116 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$65.smali — 4166 → 4073 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$42.smali — 4088 → 4108 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$78$1.smali — 3934 → 3738 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$91.smali — 3715 → 3745 bytes
+- resources/AndroidManifest.xml — 2809 → 3708 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$85.smali — 3634 → 3541 bytes
+- resources/smali/com/thegwchr/fuzzy/VulkanDrivers$Driver.smali — 2302 → 3073 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$102.smali — 3020 → 2937 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$91$1.smali — 3007 → 3017 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$87.smali — 2961 → 2971 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$84.smali — 2815 → 2825 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$96.smali — 2670 → 2697 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$64.smali — 2581 → 2488 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$93.smali — 2563 → 2460 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$42$1.smali — 2521 → 2418 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$89.smali — 2412 → 2422 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$88.smali — 2411 → 2421 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$79$1.smali — 2358 → 2162 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$66.smali — 2224 → 2121 bytes
+- source/sources/com/thegwchr/fuzzy/InstallResult.java — 2166 → 2129 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$5.smali — 1455 → 1274 bytes
+- resources/smali/com/thegwchr/fuzzy/LauncherActivity$6.smali — 1455 → 1274 bytes
+- resources/apktool.yml — 453 → 457 bytes
+- resources/assets/build-stamp — 11 → 11 bytes
+- source/resources/assets/build-stamp — 11 → 11 bytes

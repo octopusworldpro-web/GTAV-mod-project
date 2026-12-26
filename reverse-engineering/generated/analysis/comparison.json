@@ -1,0 +1,1587 @@
+{
+  "counts": {
+    "original": 1008,
+    "mod": 1626
+  },
+  "only_original": [
+    "resources/assets/touch/chat_all.png",
+    "resources/assets/touch/chat_team.png",
+    "resources/original/META-INF/ANDROIDD.RSA",
+    "resources/original/META-INF/ANDROIDD.SF",
+    "resources/original/META-INF/MANIFEST.MF",
+    "resources/smali/com/thegwchr/fuzzy/LauncherActivity$8.smali",
+    "source/resources/META-INF/ANDROIDD.RSA",
+    "source/resources/META-INF/ANDROIDD.SF",
+    "source/resources/META-INF/MANIFEST.MF",
+    "source/resources/assets/touch/chat_all.png",
+    "source/resources/assets/touch/chat_team.png"
+  ],
+  "only_mod": [
+    "resources/assets/launcher/ns_titles/sandbox.png",
+    "resources/assets/launcher/ns_titles/story.png",
+    "resources/assets/launcher/sandbox/background1.jpg",
+    "resources/assets/launcher/sandbox/background2.jpg",
+    "resources/assets/launcher/sandbox/cover.png",
+    "resources/assets/ns_licenses/Apache-2.0.txt",
+    "resources/assets/ns_licenses/Archive-Notice.txt",
+    "resources/assets/ns_licenses/libarchive13t64.txt",
+    "resources/assets/ns_licenses/libbz2-1.0.txt",
+    "resources/assets/ns_licenses/liblz4-1.txt",
+    "resources/assets/ns_licenses/liblzma5.txt",
+    "resources/assets/ns_licenses/libmbedcrypto16.txt",
+    "resources/assets/ns_licenses/libzstd1.txt",
+    "resources/assets/ns_licenses/zlib1g.txt",
+    "resources/assets/ns_logo.png",
+    "resources/assets/ns_tabs/0.png",
+    "resources/assets/ns_tabs/1.png",
+    "resources/assets/ns_tabs/2.png",
+    "resources/assets/ns_tabs/3.png",
+    "resources/assets/ns_tabs/4.png",
+    "resources/assets/ns_tabs/5.png",
+    "resources/assets/ns_tabs/6.png",
+    "resources/assets/savedata/SGTA50000",
+    "resources/assets/savedata/SGTA50000.bak",
+    "resources/assets/savedata/ns_dlclist.xml",
+    "resources/assets/savedata/ns_gameconfig.xml",
+    "resources/assets/savedata/ns_indonesia.rpf",
+    "resources/assets/savedata/ns_story_dlclist.xml",
+    "resources/assets/savedata/ns_test_dlclist.xml",
+    "resources/assets/savedata/test/balanced_gameconfig.xml",
+    "resources/assets/savedata/test/balanced_plus_gameconfig.xml",
+    "resources/assets/savedata/test/custom_ns_gameconfig.xml",
+    "resources/assets/savedata/test/extreme_gameconfig.xml",
+    "resources/assets/savedata/test/mod_gameconfig.xml",
+    "resources/assets/savedata/test/ori_gameconfig.xml",
+    "resources/lib/arm64-v8a/libarchive-jni.so",
+    "resources/lib/arm64-v8a/libnsspeednative.so",
+    "resources/lib/arm64-v8a/libopeniv.so",
+    "resources/lib/arm64-v8a/libshv.so",
+    "resources/smali/com/thegwchr/fuzzy/NSApplication.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSAutoGpu.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSAutoGpuJob.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSAutoGpuReady.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSAutoPause.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSAutoResetClick.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSCatalogClick.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSCatalogJob.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSCatalogSelect.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSDialogStyle.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSDriverCatalog.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSFileAccess.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSGraphicsRestore.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSHudSettings.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSLanguage.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSLauncherID.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSLauncherLanguage.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSManualRepair.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSModBackClick.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSModButtonInstall.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSModManagerClick.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSRepairGame.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSRepairTools.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSResetDefaultClick.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSResolutionDialog.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSResolutionSave.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSSandboxClick.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSSaveBackup.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSSavePage.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSSettingsOrder.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSSplitExit.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSSplitLanding.smali",
+    "resources/smali/com/thegwchr/fuzzy/NSSplitLaunch.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/Archive$CloseCallback.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/Archive$FreeCallback.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/Archive$OpenCallback.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/Archive$PassphraseCallback.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/Archive$ReadCallback.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/Archive$SeekCallback.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/Archive$SkipCallback.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/Archive$SwitchCallback.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/Archive$WriteCallback.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/Archive.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/ArchiveEntry$StructStat.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/ArchiveEntry$StructTimespec.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/ArchiveEntry.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/ArchiveException.smali",
+    "resources/smali_classes10/me/zhanghai/android/libarchive/R.smali",
+    "resources/smali_classes11/com/thegwchr/fuzzy/NSArchiveImport$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes11/com/thegwchr/fuzzy/NSArchiveImport$Budget.smali",
+    "resources/smali_classes11/com/thegwchr/fuzzy/NSArchiveImport$Group.smali",
+    "resources/smali_classes11/com/thegwchr/fuzzy/NSArchiveImport$Part.smali",
+    "resources/smali_classes11/com/thegwchr/fuzzy/NSArchiveImport$Scan.smali",
+    "resources/smali_classes11/com/thegwchr/fuzzy/NSArchiveImport.smali",
+    "resources/smali_classes12/com/thegwchr/fuzzy/NSRpfRename.smali",
+    "resources/smali_classes13/com/thegwchr/fuzzy/NSMultiDlc$Item.smali",
+    "resources/smali_classes13/com/thegwchr/fuzzy/NSMultiDlc.smali",
+    "resources/smali_classes14/com/thegwchr/fuzzy/NSCompatibility.smali",
+    "resources/smali_classes14/com/thegwchr/fuzzy/NSRecovery$1.smali",
+    "resources/smali_classes14/com/thegwchr/fuzzy/NSRecovery$State.smali",
+    "resources/smali_classes14/com/thegwchr/fuzzy/NSRecovery.smali",
+    "resources/smali_classes15/com/thegwchr/fuzzy/NSHistory$Clear.smali",
+    "resources/smali_classes15/com/thegwchr/fuzzy/NSHistory$Open.smali",
+    "resources/smali_classes15/com/thegwchr/fuzzy/NSHistory.smali",
+    "resources/smali_classes16/com/thegwchr/fuzzy/NSBanner$1.smali",
+    "resources/smali_classes16/com/thegwchr/fuzzy/NSBanner$2.smali",
+    "resources/smali_classes16/com/thegwchr/fuzzy/NSBanner$3.smali",
+    "resources/smali_classes16/com/thegwchr/fuzzy/NSBanner$Notice.smali",
+    "resources/smali_classes16/com/thegwchr/fuzzy/NSBanner.smali",
+    "resources/smali_classes17/com/thegwchr/fuzzy/NSRecentDlc$1.smali",
+    "resources/smali_classes17/com/thegwchr/fuzzy/NSRecentDlc.smali",
+    "resources/smali_classes18/com/thegwchr/fuzzy/NSDocumentsProvider.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/AutoEnterClick.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/AutoEnterInstall.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/Bridge$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/Bridge$Callback.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/Bridge$Command.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/Bridge.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ExitClick.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ImportClick.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ImportToast.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/L10n.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda1.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda12.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda13.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda14.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda15.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda16.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda17.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda18.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda19.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda2.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda20.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda21.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda22.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda3.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda4.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda5.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda6.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity$$ExternalSyntheticLambda7.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/MainActivity.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSAntiEjectToggle.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSAuroraDash.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSCameraCollapse.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSCameraDrag.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSCustomAction.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSCustomToggle.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSCyberAmber.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSCyberMatrix.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSCyberPurple.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSDigitalNeon.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSHudAction.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticBackport0.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda1.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda10.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda11.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda12.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda13.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda14.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda15.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda16.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda17.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda18.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda19.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda2.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda20.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda21.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda22.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda23.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda24.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda25.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda26.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda27.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda28.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda29.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda3.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda30.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda31.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda32.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda33.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda34.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda35.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda36.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda37.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda38.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda39.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda4.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda40.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda41.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda42.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda43.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda44.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda45.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda46.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda47.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda48.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda49.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda5.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda50.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda51.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda52.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda53.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda54.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda55.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda56.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda57.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda58.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda59.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda6.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda60.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda61.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda62.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda63.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda64.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda65.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda66.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda67.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda68.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda69.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda7.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda70.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda71.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda72.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda73.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda74.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda75.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda76.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda8.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda9.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$1.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$2.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$CustomVehicle.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService$TimePreset.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMenuService.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMoneyAction.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSMoneyChoice.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSNativeSpeed.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSNeonRPM.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSPhotoNoticeTimer.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSPhotoPoll.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSR18Speed.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSR18Tick.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSRecovery.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSRecoveryWorker.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSSettingsAction.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSSpeedHud.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSSpeedToggle.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSSuperGodAction.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSTechGreen.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSVehicleGodAction.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSVioletCircuit.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSWantedLight.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NSWantedPoll.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/NativeDispatch.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/R$color.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/R$drawable.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/R$id.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/R$layout.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/R$string.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/R.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ShellExecutor$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ShellExecutor$$ExternalSyntheticLambda1.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ShellExecutor$CommandResult.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ShellExecutor.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/YtClick.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/GtaCrypto.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfArchive.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfDirectory$1.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfDirectory.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$$ExternalSyntheticLambda1.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$$ExternalSyntheticLambda2.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$$ExternalSyntheticLambda3.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$$ExternalSyntheticLambda4.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$$ExternalSyntheticLambda5.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$$ExternalSyntheticLambda6.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$1.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$10.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$11.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$12.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$13.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$14.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$15.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$16.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$17.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$18.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$19.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$2.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$20.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$21.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$22.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$23.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$24.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$25.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$26.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$27.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$28.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$29.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$3.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$30.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$31.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$32.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$33.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$34.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$35.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$4.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$5.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$6.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$7.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$8.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$9.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity$EntryAdapter.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity-IA.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEditorActivity.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfEntry.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfFileEntry.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfTextEditorActivity$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfTextEditorActivity$$ExternalSyntheticLambda1.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfTextEditorActivity$1.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfTextEditorActivity$2.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfTextEditorActivity$3.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfTextEditorActivity$4.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfTextEditorActivity$5.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfTextEditorActivity$6.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/rpf/RpfTextEditorActivity.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/AuroraView$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/AuroraView$Blob.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/AuroraView.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/ConstrainedLayout.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/Glass$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/Glass$$ExternalSyntheticLambda1.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/Glass.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/GlassDrawable.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/GlassSwitch$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/GlassSwitch$$ExternalSyntheticLambda1.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/GlassSwitch$OnCheckedChangeListener.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/GlassSwitch.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/NSPanelTheme.smali",
+    "resources/smali_classes2/com/openiv/gtavloader/ui/NSRedStyle.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinData.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinListCheck.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinListPage$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinListPage$$ExternalSyntheticLambda1.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinListPage$$ExternalSyntheticLambda2.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinListPage$$ExternalSyntheticLambda3.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinListPage$$ExternalSyntheticLambda4.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinListPage$$ExternalSyntheticLambda5.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinListPage$$ExternalSyntheticLambda6.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinListPage.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinListStore$Entry.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinListStore.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda1.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda10.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda11.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda12.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda13.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda14.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda2.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda3.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda4.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda5.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda6.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda7.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda8.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$$ExternalSyntheticLambda9.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$1.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage$Apply.smali",
+    "resources/smali_classes3/com/openiv/gtavloader/SkinPage.smali",
+    "resources/smali_classes4/com/thegwchr/fuzzy/LaunchProfiles.smali",
+    "resources/smali_classes5/com/thegwchr/fuzzy/LauncherActivity$8.smali",
+    "resources/smali_classes5/com/thegwchr/fuzzy/NSExitButtonInstall.smali",
+    "resources/smali_classes5/com/thegwchr/fuzzy/NSExitGameClick.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSDlcComparator.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSDlcSortClick.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSDlcStore$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSDlcStore$$ExternalSyntheticLambda1.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSDlcStore.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda1.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda10.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda11.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda12.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda13.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda14.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda15.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda16.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda17.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda18.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda19.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda2.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda20.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda21.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda22.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda23.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda24.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda25.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda26.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda27.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda28.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda29.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda3.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda30.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda31.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda32.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda4.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda5.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda6.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda7.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda8.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager$$ExternalSyntheticLambda9.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSLauncherModManager.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSModelLists.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSNewHighlight.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSPackCategoryClick.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSPedProfileClick.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSPopupCancel.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSRpfImport.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/NSZipImport.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/mods/Rpf7$1.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/mods/Rpf7$EncryptedException.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/mods/Rpf7$Entry.smali",
+    "resources/smali_classes6/com/thegwchr/fuzzy/mods/Rpf7.smali",
+    "resources/smali_classes7/com/thegwchr/fuzzy/NSNestedZip$1.smali",
+    "resources/smali_classes7/com/thegwchr/fuzzy/NSNestedZip.smali",
+    "resources/smali_classes8/com/thegwchr/fuzzy/NSPackMaker$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes8/com/thegwchr/fuzzy/NSPackMaker$$ExternalSyntheticLambda1.smali",
+    "resources/smali_classes8/com/thegwchr/fuzzy/NSPackMaker$N.smali",
+    "resources/smali_classes8/com/thegwchr/fuzzy/NSPackMaker.smali",
+    "resources/smali_classes9/com/thegwchr/fuzzy/NSAutoPed$$ExternalSyntheticLambda0.smali",
+    "resources/smali_classes9/com/thegwchr/fuzzy/NSAutoPed$N.smali",
+    "resources/smali_classes9/com/thegwchr/fuzzy/NSAutoPed$Scan$1.smali",
+    "resources/smali_classes9/com/thegwchr/fuzzy/NSAutoPed$Scan.smali",
+    "resources/smali_classes9/com/thegwchr/fuzzy/NSAutoPed.smali",
+    "resources/smali_classes9/com/thegwchr/fuzzy/NSImportR3.smali",
+    "resources/smali_classes9/com/thegwchr/fuzzy/NSXmlCompat.smali",
+    "source/resources/assets/launcher/ns_titles/sandbox.png",
+    "source/resources/assets/launcher/ns_titles/story.png",
+    "source/resources/assets/launcher/sandbox/background1.jpg",
+    "source/resources/assets/launcher/sandbox/background2.jpg",
+    "source/resources/assets/launcher/sandbox/cover.png",
+    "source/resources/assets/ns_licenses/Apache-2.0.txt",
+    "source/resources/assets/ns_licenses/Archive-Notice.txt",
+    "source/resources/assets/ns_licenses/libarchive13t64.txt",
+    "source/resources/assets/ns_licenses/libbz2-1.0.txt",
+    "source/resources/assets/ns_licenses/liblz4-1.txt",
+    "source/resources/assets/ns_licenses/liblzma5.txt",
+    "source/resources/assets/ns_licenses/libmbedcrypto16.txt",
+    "source/resources/assets/ns_licenses/libzstd1.txt",
+    "source/resources/assets/ns_licenses/zlib1g.txt",
+    "source/resources/assets/ns_logo.png",
+    "source/resources/assets/ns_tabs/0.png",
+    "source/resources/assets/ns_tabs/1.png",
+    "source/resources/assets/ns_tabs/2.png",
+    "source/resources/assets/ns_tabs/3.png",
+    "source/resources/assets/ns_tabs/4.png",
+    "source/resources/assets/ns_tabs/5.png",
+    "source/resources/assets/ns_tabs/6.png",
+    "source/resources/assets/savedata/SGTA50000",
+    "source/resources/assets/savedata/SGTA50000.bak",
+    "source/resources/assets/savedata/ns_dlclist.xml",
+    "source/resources/assets/savedata/ns_gameconfig.xml",
+    "source/resources/assets/savedata/ns_indonesia.rpf",
+    "source/resources/assets/savedata/ns_story_dlclist.xml",
+    "source/resources/assets/savedata/ns_test_dlclist.xml",
+    "source/resources/assets/savedata/test/balanced_gameconfig.xml",
+    "source/resources/assets/savedata/test/balanced_plus_gameconfig.xml",
+    "source/resources/assets/savedata/test/custom_ns_gameconfig.xml",
+    "source/resources/assets/savedata/test/extreme_gameconfig.xml",
+    "source/resources/assets/savedata/test/mod_gameconfig.xml",
+    "source/resources/assets/savedata/test/ori_gameconfig.xml",
+    "source/resources/classes10.dex",
+    "source/resources/classes11.dex",
+    "source/resources/classes12.dex",
+    "source/resources/classes13.dex",
+    "source/resources/classes14.dex",
+    "source/resources/classes15.dex",
+    "source/resources/classes16.dex",
+    "source/resources/classes17.dex",
+    "source/resources/classes18.dex",
+    "source/resources/classes2.dex",
+    "source/resources/classes3.dex",
+    "source/resources/classes4.dex",
+    "source/resources/classes5.dex",
+    "source/resources/classes6.dex",
+    "source/resources/classes7.dex",
+    "source/resources/classes8.dex",
+    "source/resources/classes9.dex",
+    "source/resources/lib/arm64-v8a/libarchive-jni.so",
+    "source/resources/lib/arm64-v8a/libnsspeednative.so",
+    "source/resources/lib/arm64-v8a/libopeniv.so",
+    "source/resources/lib/arm64-v8a/libshv.so",
+    "source/sources/com/openiv/gtavloader/AutoEnterClick.java",
+    "source/sources/com/openiv/gtavloader/AutoEnterInstall.java",
+    "source/sources/com/openiv/gtavloader/Bridge.java",
+    "source/sources/com/openiv/gtavloader/ExitClick.java",
+    "source/sources/com/openiv/gtavloader/ImportClick.java",
+    "source/sources/com/openiv/gtavloader/ImportToast.java",
+    "source/sources/com/openiv/gtavloader/L10n.java",
+    "source/sources/com/openiv/gtavloader/MainActivity.java",
+    "source/sources/com/openiv/gtavloader/NSAntiEjectToggle.java",
+    "source/sources/com/openiv/gtavloader/NSAuroraDash.java",
+    "source/sources/com/openiv/gtavloader/NSCameraCollapse.java",
+    "source/sources/com/openiv/gtavloader/NSCameraDrag.java",
+    "source/sources/com/openiv/gtavloader/NSCustomAction.java",
+    "source/sources/com/openiv/gtavloader/NSCustomToggle.java",
+    "source/sources/com/openiv/gtavloader/NSCyberAmber.java",
+    "source/sources/com/openiv/gtavloader/NSCyberMatrix.java",
+    "source/sources/com/openiv/gtavloader/NSCyberPurple.java",
+    "source/sources/com/openiv/gtavloader/NSDigitalNeon.java",
+    "source/sources/com/openiv/gtavloader/NSHudAction.java",
+    "source/sources/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticBackport0.java",
+    "source/sources/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda20.java",
+    "source/sources/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda35.java",
+    "source/sources/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda36.java",
+    "source/sources/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda37.java",
+    "source/sources/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda51.java",
+    "source/sources/com/openiv/gtavloader/NSMenuService$$ExternalSyntheticLambda58.java",
+    "source/sources/com/openiv/gtavloader/NSMenuService.java",
+    "source/sources/com/openiv/gtavloader/NSMoneyAction.java",
+    "source/sources/com/openiv/gtavloader/NSMoneyChoice.java",
+    "source/sources/com/openiv/gtavloader/NSNativeSpeed.java",
+    "source/sources/com/openiv/gtavloader/NSNeonRPM.java",
+    "source/sources/com/openiv/gtavloader/NSPhotoNoticeTimer.java",
+    "source/sources/com/openiv/gtavloader/NSPhotoPoll.java",
+    "source/sources/com/openiv/gtavloader/NSR18Speed.java",
+    "source/sources/com/openiv/gtavloader/NSR18Tick.java",
+    "source/sources/com/openiv/gtavloader/NSRecovery.java",
+    "source/sources/com/openiv/gtavloader/NSRecoveryWorker.java",
+    "source/sources/com/openiv/gtavloader/NSSettingsAction.java",
+    "source/sources/com/openiv/gtavloader/NSSpeedHud.java",
+    "source/sources/com/openiv/gtavloader/NSSpeedToggle.java",
+    "source/sources/com/openiv/gtavloader/NSSuperGodAction.java",
+    "source/sources/com/openiv/gtavloader/NSTechGreen.java",
+    "source/sources/com/openiv/gtavloader/NSVehicleGodAction.java",
+    "source/sources/com/openiv/gtavloader/NSVioletCircuit.java",
+    "source/sources/com/openiv/gtavloader/NSWantedLight.java",
+    "source/sources/com/openiv/gtavloader/NSWantedPoll.java",
+    "source/sources/com/openiv/gtavloader/NativeDispatch.java",
+    "source/sources/com/openiv/gtavloader/R.java",
+    "source/sources/com/openiv/gtavloader/ShellExecutor.java",
+    "source/sources/com/openiv/gtavloader/SkinData.java",
+    "source/sources/com/openiv/gtavloader/SkinListCheck.java",
+    "source/sources/com/openiv/gtavloader/SkinListPage.java",
+    "source/sources/com/openiv/gtavloader/SkinListStore.java",
+    "source/sources/com/openiv/gtavloader/SkinPage.java",
+    "source/sources/com/openiv/gtavloader/YtClick.java",
+    "source/sources/com/openiv/gtavloader/rpf/GtaCrypto.java",
+    "source/sources/com/openiv/gtavloader/rpf/RpfArchive.java",
+    "source/sources/com/openiv/gtavloader/rpf/RpfDirectory.java",
+    "source/sources/com/openiv/gtavloader/rpf/RpfEditorActivity.java",
+    "source/sources/com/openiv/gtavloader/rpf/RpfEntry.java",
+    "source/sources/com/openiv/gtavloader/rpf/RpfFileEntry.java",
+    "source/sources/com/openiv/gtavloader/rpf/RpfTextEditorActivity.java",
+    "source/sources/com/openiv/gtavloader/ui/AuroraView.java",
+    "source/sources/com/openiv/gtavloader/ui/ConstrainedLayout.java",
+    "source/sources/com/openiv/gtavloader/ui/Glass.java",
+    "source/sources/com/openiv/gtavloader/ui/GlassDrawable.java",
+    "source/sources/com/openiv/gtavloader/ui/GlassSwitch.java",
+    "source/sources/com/openiv/gtavloader/ui/NSPanelTheme.java",
+    "source/sources/com/openiv/gtavloader/ui/NSRedStyle.java",
+    "source/sources/com/thegwchr/fuzzy/LaunchProfiles.java",
+    "source/sources/com/thegwchr/fuzzy/NSApplication.java",
+    "source/sources/com/thegwchr/fuzzy/NSArchiveImport.java",
+    "source/sources/com/thegwchr/fuzzy/NSAutoGpu.java",
+    "source/sources/com/thegwchr/fuzzy/NSAutoGpuJob.java",
+    "source/sources/com/thegwchr/fuzzy/NSAutoGpuReady.java",
+    "source/sources/com/thegwchr/fuzzy/NSAutoPause.java",
+    "source/sources/com/thegwchr/fuzzy/NSAutoPed.java",
+    "source/sources/com/thegwchr/fuzzy/NSAutoResetClick.java",
+    "source/sources/com/thegwchr/fuzzy/NSBanner.java",
+    "source/sources/com/thegwchr/fuzzy/NSCatalogClick.java",
+    "source/sources/com/thegwchr/fuzzy/NSCatalogJob.java",
+    "source/sources/com/thegwchr/fuzzy/NSCatalogSelect.java",
+    "source/sources/com/thegwchr/fuzzy/NSCompatibility.java",
+    "source/sources/com/thegwchr/fuzzy/NSDialogStyle.java",
+    "source/sources/com/thegwchr/fuzzy/NSDlcComparator.java",
+    "source/sources/com/thegwchr/fuzzy/NSDlcSortClick.java",
+    "source/sources/com/thegwchr/fuzzy/NSDlcStore$$ExternalSyntheticLambda0.java",
+    "source/sources/com/thegwchr/fuzzy/NSDlcStore$$ExternalSyntheticLambda1.java",
+    "source/sources/com/thegwchr/fuzzy/NSDlcStore.java",
+    "source/sources/com/thegwchr/fuzzy/NSDocumentsProvider.java",
+    "source/sources/com/thegwchr/fuzzy/NSDriverCatalog.java",
+    "source/sources/com/thegwchr/fuzzy/NSExitButtonInstall.java",
+    "source/sources/com/thegwchr/fuzzy/NSExitGameClick.java",
+    "source/sources/com/thegwchr/fuzzy/NSFileAccess.java",
+    "source/sources/com/thegwchr/fuzzy/NSGraphicsRestore.java",
+    "source/sources/com/thegwchr/fuzzy/NSHistory.java",
+    "source/sources/com/thegwchr/fuzzy/NSHudSettings.java",
+    "source/sources/com/thegwchr/fuzzy/NSImportR3.java",
+    "source/sources/com/thegwchr/fuzzy/NSLanguage.java",
+    "source/sources/com/thegwchr/fuzzy/NSLauncherID.java",
+    "source/sources/com/thegwchr/fuzzy/NSLauncherLanguage.java",
+    "source/sources/com/thegwchr/fuzzy/NSLauncherModManager.java",
+    "source/sources/com/thegwchr/fuzzy/NSManualRepair.java",
+    "source/sources/com/thegwchr/fuzzy/NSModBackClick.java",
+    "source/sources/com/thegwchr/fuzzy/NSModButtonInstall.java",
+    "source/sources/com/thegwchr/fuzzy/NSModManagerClick.java",
+    "source/sources/com/thegwchr/fuzzy/NSModelLists.java",
+    "source/sources/com/thegwchr/fuzzy/NSMultiDlc.java",
+    "source/sources/com/thegwchr/fuzzy/NSNestedZip.java",
+    "source/sources/com/thegwchr/fuzzy/NSNewHighlight.java",
+    "source/sources/com/thegwchr/fuzzy/NSPackCategoryClick.java",
+    "source/sources/com/thegwchr/fuzzy/NSPackMaker.java",
+    "source/sources/com/thegwchr/fuzzy/NSPedProfileClick.java",
+    "source/sources/com/thegwchr/fuzzy/NSPopupCancel.java",
+    "source/sources/com/thegwchr/fuzzy/NSRecentDlc.java",
+    "source/sources/com/thegwchr/fuzzy/NSRecovery.java",
+    "source/sources/com/thegwchr/fuzzy/NSRepairGame.java",
+    "source/sources/com/thegwchr/fuzzy/NSRepairTools.java",
+    "source/sources/com/thegwchr/fuzzy/NSResetDefaultClick.java",
+    "source/sources/com/thegwchr/fuzzy/NSResolutionDialog.java",
+    "source/sources/com/thegwchr/fuzzy/NSResolutionSave.java",
+    "source/sources/com/thegwchr/fuzzy/NSRpfImport.java",
+    "source/sources/com/thegwchr/fuzzy/NSRpfRename.java",
+    "source/sources/com/thegwchr/fuzzy/NSSandboxClick.java",
+    "source/sources/com/thegwchr/fuzzy/NSSaveBackup.java",
+    "source/sources/com/thegwchr/fuzzy/NSSavePage.java",
+    "source/sources/com/thegwchr/fuzzy/NSSettingsOrder.java",
+    "source/sources/com/thegwchr/fuzzy/NSSplitExit.java",
+    "source/sources/com/thegwchr/fuzzy/NSSplitLanding.java",
+    "source/sources/com/thegwchr/fuzzy/NSSplitLaunch.java",
+    "source/sources/com/thegwchr/fuzzy/NSXmlCompat.java",
+    "source/sources/com/thegwchr/fuzzy/NSZipImport.java",
+    "source/sources/com/thegwchr/fuzzy/mods/Rpf7.java",
+    "source/sources/me/zhanghai/android/libarchive/Archive.java",
+    "source/sources/me/zhanghai/android/libarchive/ArchiveEntry.java",
+    "source/sources/me/zhanghai/android/libarchive/ArchiveException.java",
+    "source/sources/me/zhanghai/android/libarchive/R.java"
+  ],
+  "changed": [
+    {
+      "path": "resources/AndroidManifest.xml",
+      "original": {
+        "size": 2809,
+        "sha256": "1a84c687402a53aabdb26a3cb9c763ac366c6723a5a191b5309dd3b380027e61"
+      },
+      "mod": {
+        "size": 3708,
+        "sha256": "74207d5a0acdac860f33fe2601bf35ced33cfef5cdd8db7e09cbc2de0e880866"
+      }
+    },
+    {
+      "path": "resources/apktool.yml",
+      "original": {
+        "size": 453,
+        "sha256": "218728e814a14527e59b2905cdfd6dfcfe070b79f27afa0c3738155b9f2c1718"
+      },
+      "mod": {
+        "size": 457,
+        "sha256": "e3e1be0747cd6d732b4935888bf6a407670149c87a3b9e6c9ea88bd218462c28"
+      }
+    },
+    {
+      "path": "resources/assets/build-stamp",
+      "original": {
+        "size": 11,
+        "sha256": "8c21592b6e555016077b4d83bef93bd674822cf54a55e9c89ab535b2ccd72677"
+      },
+      "mod": {
+        "size": 11,
+        "sha256": "2e20346fbc47d5ba34ad43f0ecd3822b68fe301ab401d5e3b3a27da8e56c2d77"
+      }
+    },
+    {
+      "path": "resources/assets/launcher/background1.jpg",
+      "original": {
+        "size": 211484,
+        "sha256": "ce16c577f5eb6ed995c874f711e1bee769b70c8437929d2c83852d65001ce2e3"
+      },
+      "mod": {
+        "size": 341996,
+        "sha256": "efa56750a97cb1222737095af35cd39e8953e336a535115035cba76e57afab29"
+      }
+    },
+    {
+      "path": "resources/assets/launcher/background2.jpg",
+      "original": {
+        "size": 196238,
+        "sha256": "9144e387822ded174ec662a978e3febad7129e1899fb662793d052babcf33162"
+      },
+      "mod": {
+        "size": 253289,
+        "sha256": "994deb18b5dc9888055316e595baeae3f651250f3ad9694fa8e86df624d8051b"
+      }
+    },
+    {
+      "path": "resources/assets/launcher/background3.jpg",
+      "original": {
+        "size": 153075,
+        "sha256": "40d3beb08a4b678952e611bb92fd158a7e434e7ad41cbe29c28d44cca4bb18b2"
+      },
+      "mod": {
+        "size": 285150,
+        "sha256": "25c480cefeff74b96fe53bef1635fb658cbc4039a60c5bc49f0ab8b30e6223fc"
+      }
+    },
+    {
+      "path": "resources/assets/launcher/background4.jpg",
+      "original": {
+        "size": 188839,
+        "sha256": "876b627d4357879206415b38d094c5fe3b5fd93dd63a468c3ea1fc4ce1d140c1"
+      },
+      "mod": {
+        "size": 304503,
+        "sha256": "85520a15d2d74fab40558b60019cdb7d79818be1f21b644084ef1ecdd52c411b"
+      }
+    },
+    {
+      "path": "resources/assets/touch/atlas.bin",
+      "original": {
+        "size": 42115632,
+        "sha256": "1551d300e1aa5890822acd4c0fd3cba7c41ca062968f1c62fa334e64708d6d92"
+      },
+      "mod": {
+        "size": 23145544,
+        "sha256": "eb7c1be620052156b931d008b47ec9b0130043dc5237c0244f10d2d328a5bcf2"
+      }
+    },
+    {
+      "path": "resources/lib/arm64-v8a/libgtav.so",
+      "original": {
+        "size": 71099024,
+        "sha256": "9240eb99338a6b0f7f9e39a0ecf9dda5ca2f3e0125b24d649c8016132054eee7"
+      },
+      "mod": {
+        "size": 70910776,
+        "sha256": "6d15445f460388b3aa7113833d548e38da607e209f6ea6e8528d8e3723c8eb64"
+      }
+    },
+    {
+      "path": "resources/original/AndroidManifest.xml",
+      "original": {
+        "size": 5584,
+        "sha256": "dcc0b4e26cf4485b81582bc91f12167e27f3e6b18ca8c78f82d1a4ea7992cf1f"
+      },
+      "mod": {
+        "size": 7448,
+        "sha256": "4b1aa7687a051982f053716d76a2d67d4f7d9e4eeed92c4ee98c7f4bf111c2bf"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/AchievementsPage.smali",
+      "original": {
+        "size": 17959,
+        "sha256": "40b8ace25ec6c7a846a999d4a9c788d4d51abcfd47a45cf636a0e554ed72a997"
+      },
+      "mod": {
+        "size": 17989,
+        "sha256": "8b5192c8bcea881bc86fde5ed8a0fbb32c13e162de36fe2b5775a958e1960f8e"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/BenchmarkResults.smali",
+      "original": {
+        "size": 19983,
+        "sha256": "d3fb0999a37d313df5975bbc75d6e8779ec223720226ff86884d5022097a3a2f"
+      },
+      "mod": {
+        "size": 20003,
+        "sha256": "83ae666f0b501a65aba799ba58197463bc57d3e4908712beba54debf6fdc1ebd"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/CrashReport.smali",
+      "original": {
+        "size": 31913,
+        "sha256": "992a131ab15cbe90cd055bb31353dd82e1c741aaf9f1bda28ac03ce5283a100e"
+      },
+      "mod": {
+        "size": 31925,
+        "sha256": "ca9944f102770ba12c70a4c1de079578cf15c4718e39f304c332ecbb02fdd093"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/GTAVNativeActivity.smali",
+      "original": {
+        "size": 89633,
+        "sha256": "46a48b6ee0372d138fb47012e9458480aed235269492a6b5da11d1217c4447f0"
+      },
+      "mod": {
+        "size": 104604,
+        "sha256": "53c12501a061256f3633319ac4132a7a56ca0bb257e73979860d4684cf867db9"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/InstallResult.smali",
+      "original": {
+        "size": 5383,
+        "sha256": "8ed487fe3857a2c137bf38b2be8da1423ff3619f6eb86a2c91040d4473e20221"
+      },
+      "mod": {
+        "size": 5280,
+        "sha256": "e4612ba954dab6a9bfcc9f46cdf34c4b48f6e0e9b471147b6362ed58b1eba28c"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$101.smali",
+      "original": {
+        "size": 4568,
+        "sha256": "cc5f6ca59408dcdb5d147f377b56f90932dbf0b2198e2dd61874e7ecc502810c"
+      },
+      "mod": {
+        "size": 4485,
+        "sha256": "e1d162c8e17017966abf5192b8808fee9e98e22c4eee4e5797f3b8bd30d7fef6"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$102.smali",
+      "original": {
+        "size": 3020,
+        "sha256": "9dc048854e457e856306ac02d6cae5aaaec3ab101dffea9e8b5e8bb3f6a9f900"
+      },
+      "mod": {
+        "size": 2937,
+        "sha256": "1404743da38435e1eeca151a0c62e11971afc59b27fa06a21e5a1f8d5192ea7f"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$20.smali",
+      "original": {
+        "size": 5351,
+        "sha256": "ad60fe2b7686b33159c0b3a334445df881cfebfba64d700641c9a15a16b06069"
+      },
+      "mod": {
+        "size": 5278,
+        "sha256": "a0ac8b9758992415c5421344e82cc65d4bbdcd3a4580181ae5689435864b9c06"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$32.smali",
+      "original": {
+        "size": 6711,
+        "sha256": "7071cc9620dc3c65a149270abc5624938ed6ae0a16aaaf5a2fd11e7b40b2050d"
+      },
+      "mod": {
+        "size": 5361,
+        "sha256": "cf89fbe86322ec1b1a13561de6dff267739366db2ee62e1a26763d4c106f979f"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$33.smali",
+      "original": {
+        "size": 4708,
+        "sha256": "a3487a718ea452a9802d605297c9c508fd8217b4ddd004dfbaa6f14073f533d2"
+      },
+      "mod": {
+        "size": 5220,
+        "sha256": "e4b0be636bb66d7567f3a0ad27add19d0241058c7ccb2a43d689ef170e18c21d"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$36.smali",
+      "original": {
+        "size": 4526,
+        "sha256": "2cb0aefde1f3766bfe48be8aeecf60edf2561b51cc6b5b2b8e5b60e01824d91e"
+      },
+      "mod": {
+        "size": 4536,
+        "sha256": "a8214bdcfe5a4ad29fec64854b4b12c0dc081a52f6e77f97ff504512ff0bf0e0"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$41.smali",
+      "original": {
+        "size": 4408,
+        "sha256": "b5ccecf4f437fca9b6ea547e0fe487652014c661a809b4a0f745bbc354d172b8"
+      },
+      "mod": {
+        "size": 4315,
+        "sha256": "ba6ba5bae82432b489ec18b350969760a27e48e883e62992cd3094d87c2b4799"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$42$1.smali",
+      "original": {
+        "size": 2521,
+        "sha256": "8f533f16c9b7b32d7a2f5f00e1ec3e65f1a8d0263eaba9f49360dbf8093dae6c"
+      },
+      "mod": {
+        "size": 2418,
+        "sha256": "8e019cb513e94196c1e12f52ecebc499946d326ddae64b9ce2d4d539c22a215a"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$42.smali",
+      "original": {
+        "size": 4088,
+        "sha256": "5b8f97bd6e3828b5d70208094eae5841fee29040cff3836e3ed23abbb11ab1c9"
+      },
+      "mod": {
+        "size": 4108,
+        "sha256": "ecce8907778b14b83331089d32ac5661d128a4884027976d90e062abe9ecf7fc"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$5.smali",
+      "original": {
+        "size": 1455,
+        "sha256": "acee1b77fc6f57ae3b7bb079fd29ab33d165df2258fed480c530c6ffc1a96714"
+      },
+      "mod": {
+        "size": 1274,
+        "sha256": "db4ad334f11b3d2a51f52a2ccfec2f306525f08bc8b793bca8a5fbe4a7ea039d"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$6.smali",
+      "original": {
+        "size": 1455,
+        "sha256": "786e77e15f053d578dd3eeade844e019298c3214f3a11490770725f46d02e05c"
+      },
+      "mod": {
+        "size": 1274,
+        "sha256": "18a80baee595459e0206adc45afd2ab756032d8f6d423d509a338293f6aa999d"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$63.smali",
+      "original": {
+        "size": 7754,
+        "sha256": "aae0db990868b40ccab5dad7cbd3cb8aa654255774f3b1a882bef3c6dc67d6d1"
+      },
+      "mod": {
+        "size": 7784,
+        "sha256": "f309da1b3748dadc9ddd91cf1f0d4520992f01f813c2397b4230847c0d211c46"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$64.smali",
+      "original": {
+        "size": 2581,
+        "sha256": "86173b2e3b263934d579e5e98ae5af3ce42c2496dcd7ed1b092b5c88a5a8e64d"
+      },
+      "mod": {
+        "size": 2488,
+        "sha256": "132f9a2f44866d66c4498689dcc558210ac2f1fc7e71028a57ffbb1fe3b100d1"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$65.smali",
+      "original": {
+        "size": 4166,
+        "sha256": "f74cb8b0e5e46bdee66ba476fd73c987a11f8db767d45232da03ccc1fecbac3d"
+      },
+      "mod": {
+        "size": 4073,
+        "sha256": "84c7efbfbef27134214a0dbb01ee9af0e34cb650ff612bff9ec9e2d2066f9505"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$66.smali",
+      "original": {
+        "size": 2224,
+        "sha256": "33079da0f5e1b546890b2db1000ef46e2a4d78129b7ac0e555b16a15ed232a97"
+      },
+      "mod": {
+        "size": 2121,
+        "sha256": "a1dd585c4529c196ee3d632d53659294d078d7990644d39bba78d5c734eea8ca"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$68$1.smali",
+      "original": {
+        "size": 5427,
+        "sha256": "14313110577eb12044fffbe8e9a758a427ed8918dbfa1d18da161a669a9f0ae1"
+      },
+      "mod": {
+        "size": 5231,
+        "sha256": "ca7bf49d990feea410e4451fad9a24a7f55d7cbefcddcbfe0b2ff70bc1bdddb3"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$68.smali",
+      "original": {
+        "size": 7246,
+        "sha256": "7d5af14a565a00c31a03a2f57d1c740a58dfb575a2938036edca5d95407f1953"
+      },
+      "mod": {
+        "size": 7153,
+        "sha256": "fae51ac44843b00ad0f35a2e2d1d5ffcce72fc95b0bd34e7f3393ec3ffcc1545"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$70.smali",
+      "original": {
+        "size": 7075,
+        "sha256": "d91e5d7a6126300f6577fa1ffe4f5b55df3d03d9524abb83314d12a25fd113cd"
+      },
+      "mod": {
+        "size": 6992,
+        "sha256": "9ae1c2af7fc2707a9bd8baf7c22b6a2a305dad4acc9a4135212eea432f7b1738"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$78$1.smali",
+      "original": {
+        "size": 3934,
+        "sha256": "06a30160f8f13af6490d84dee1258e5987aa37e631c3d84d1014157c615f41cf"
+      },
+      "mod": {
+        "size": 3738,
+        "sha256": "01f0c9ef34fbefb3ca74cebea74b6d78b97fb6ca76333439693603ae9f37a667"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$79$1.smali",
+      "original": {
+        "size": 2358,
+        "sha256": "46ae0df75e464789cab658c5a4a9d8a21609e0bfc9100bfe5c3ea462c16f2b08"
+      },
+      "mod": {
+        "size": 2162,
+        "sha256": "cea43fd93e6951a2585048db7576e6ea2673ace13a949a4f5a91d7ac63961773"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$79.smali",
+      "original": {
+        "size": 4852,
+        "sha256": "666193d9408ae436517ee866d4cc254ed8b1cb9045ccbdc46fcda360a10b1076"
+      },
+      "mod": {
+        "size": 4759,
+        "sha256": "0f81e73438ec47f6c3dd18a39b7c9b5f8b42ef9fda8ab074738e0e27df832c5c"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$84.smali",
+      "original": {
+        "size": 2815,
+        "sha256": "e89205a25b8338318d5896fd60674176190b9fd8fbff24503cc1d8dee93c5138"
+      },
+      "mod": {
+        "size": 2825,
+        "sha256": "4f42c735e9e9b7959ea4a8062154c57a1a6e2a637dcd7bb9df1009e8c7b2edea"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$85.smali",
+      "original": {
+        "size": 3634,
+        "sha256": "eda44d76e9de03cba2453d22c87482146927ba66cd86a2c1d49addde07d93a18"
+      },
+      "mod": {
+        "size": 3541,
+        "sha256": "e0062e7a24935f5fb9082e83b431d1c568bc12c585e8c2af132da8ec14846696"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$86.smali",
+      "original": {
+        "size": 13980,
+        "sha256": "05cea84e242a2415f034f802e3baa445394d6f1b46e8ec4390b6fbe9da23d0a1"
+      },
+      "mod": {
+        "size": 14030,
+        "sha256": "ab51e48d050f0b1b13f4764ff41dcdfb621a3360455b41a39f0f797a771e0f98"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$87.smali",
+      "original": {
+        "size": 2961,
+        "sha256": "b298b52548bd835b70275523ed53c8fe7ee2de485767c9e82039e31e075b344f"
+      },
+      "mod": {
+        "size": 2971,
+        "sha256": "b9fff59cc039f5fdb2247b1d4cd6c6dff10f13a92b0cb2beb9d6d5cd2660a407"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$88.smali",
+      "original": {
+        "size": 2411,
+        "sha256": "8972b6cd6fa8279f9a3a049ed981c6c0c645be5ae00785c337d6abb5c00433ad"
+      },
+      "mod": {
+        "size": 2421,
+        "sha256": "520ca05a5a2b5c2d5c641da5db20906d83a454e55a58c3399cc3766838390d32"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$89.smali",
+      "original": {
+        "size": 2412,
+        "sha256": "d2e11f3e0df497897215eac30826393574b095ff8b606a1ff552c948ae9587df"
+      },
+      "mod": {
+        "size": 2422,
+        "sha256": "cdb327d57783b81cca5e434e4c284b259c4d275f0e6c9077d2500ecf71d27ef7"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$91$1.smali",
+      "original": {
+        "size": 3007,
+        "sha256": "71e04acf29bdf51f1e383c4a87a267e304663d36356c5d8b08c97246acfcd78a"
+      },
+      "mod": {
+        "size": 3017,
+        "sha256": "9f26d3044380fb687452f97b1390b8099c25dfaf8661a066f99dbec1faf508fb"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$91.smali",
+      "original": {
+        "size": 3715,
+        "sha256": "35b86a366d5b67ed4a8269eaf936deeb5d78802107d46e09f62dc4911d6df2bf"
+      },
+      "mod": {
+        "size": 3745,
+        "sha256": "6d14dbe79831607aba8c481ae1f5b9204095e0f7db2cffcb6aac8d0ba9ae622d"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$93.smali",
+      "original": {
+        "size": 2563,
+        "sha256": "ecf3bb76ae3d8a569bce9dcb87b98154f2d9beec5904099b1c62eebb3cec0210"
+      },
+      "mod": {
+        "size": 2460,
+        "sha256": "4cac86f3d6dd51eaf717544e7ab7227b77cc04b50164b2dcdb3162bb508a33ea"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$94.smali",
+      "original": {
+        "size": 4302,
+        "sha256": "0fed51dc4e2dca34fd2b088e5320f51fec8fc959298fe22dfe731a4dca3d38aa"
+      },
+      "mod": {
+        "size": 4116,
+        "sha256": "37d80341c862d2c1b4aeb37d309bd79235e09cb124b3f2f7368d48d93cae1829"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$96.smali",
+      "original": {
+        "size": 2670,
+        "sha256": "f097556d4f4d85778138fb15d1e48185be6ea0e9bbae99f62cb536bf417c7ef8"
+      },
+      "mod": {
+        "size": 2697,
+        "sha256": "04a0a95148c9963ce8abf5d059ce140a94f5173a99f40f8ac1cb7b102e169237"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity$98.smali",
+      "original": {
+        "size": 7468,
+        "sha256": "6ca94ca33cd5cb8626025992ce663453045c11b5b0f8a17e44854300b0adb41d"
+      },
+      "mod": {
+        "size": 7375,
+        "sha256": "2e5fefedecbd0baaa826eb65404ab3b98eece04bcfc1eb7fb419d9c0bf982f2e"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/LauncherActivity.smali",
+      "original": {
+        "size": 446485,
+        "sha256": "ef64f9b0bb5490df9468e75e4a91ed3a924f57f97100d7028ddaf7e64cd825bf"
+      },
+      "mod": {
+        "size": 511113,
+        "sha256": "8b08b89b10216737ab4a8c446c95f6729956bf07c3d45bd030d538999f000fa9"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/MirrorPicker$2$1$1.smali",
+      "original": {
+        "size": 9794,
+        "sha256": "3209bec3c0b7aaea2bf71db818397f353730308b28bc9187fd9bc3ecfb118f41"
+      },
+      "mod": {
+        "size": 9834,
+        "sha256": "e0a81d73b4efb86d6b082840d03d552c5170bd9866a4730ed2f3016ba80f2ea1"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/MirrorPicker$2.smali",
+      "original": {
+        "size": 4829,
+        "sha256": "0f04222251a207638a29a9fba1f8240553ce5040171cf41f7302558529dff95d"
+      },
+      "mod": {
+        "size": 4849,
+        "sha256": "7903ae3af09eaa303ac02f27820ee361380d24ba85e9a7c640e5b083e44ad969"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/MirrorPicker.smali",
+      "original": {
+        "size": 13658,
+        "sha256": "ea9a7b11677fd661058631822356620c375c81da59645ad38442dabb0f822115"
+      },
+      "mod": {
+        "size": 13748,
+        "sha256": "7b88f437eb60b42e83cfb64d58855590374e1ff30e53731b4c529c88d6cbfcb1"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/TouchOverlay.smali",
+      "original": {
+        "size": 153378,
+        "sha256": "368c903cc1414689629390c0b592809a146d2a6117dd969f73281b49e3e8e97a"
+      },
+      "mod": {
+        "size": 153277,
+        "sha256": "c5d1efe0b34d75ee56d2b5f7d7dc561432cb3d6c951b4d63dfb1e6ef620d5780"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/VulkanDrivers$Driver.smali",
+      "original": {
+        "size": 2302,
+        "sha256": "9d4a34b09782238772371c348366917bda17071283386da2d8d5ed27a5aa4617"
+      },
+      "mod": {
+        "size": 3073,
+        "sha256": "f2bc13c5b9507a72ed9093a2c15a03650e2553c408dac44dc75d19b922d40282"
+      }
+    },
+    {
+      "path": "resources/smali/com/thegwchr/fuzzy/VulkanDrivers.smali",
+      "original": {
+        "size": 32454,
+        "sha256": "0fed3b74a40d932130cdc1e48a5ea3b732f543b9c6ab28d7334d5ed9643f780b"
+      },
+      "mod": {
+        "size": 33734,
+        "sha256": "847c1a98a16b90d36ab1ebbd9a1345991c111507f8e2a96668bfd8a33c86d2c1"
+      }
+    },
+    {
+      "path": "source/resources/AndroidManifest.xml",
+      "original": {
+        "size": 3345,
+        "sha256": "f4ed2a75f9dcc870fc1d310b4ef3294adaec9a2b812e13a0cdfaf2d5d2d668f3"
+      },
+      "mod": {
+        "size": 4416,
+        "sha256": "60f387e57c196be1010e60035c6f54f449e06afc6a46c960b90d9ea533be7b25"
+      }
+    },
+    {
+      "path": "source/resources/assets/build-stamp",
+      "original": {
+        "size": 11,
+        "sha256": "8c21592b6e555016077b4d83bef93bd674822cf54a55e9c89ab535b2ccd72677"
+      },
+      "mod": {
+        "size": 11,
+        "sha256": "2e20346fbc47d5ba34ad43f0ecd3822b68fe301ab401d5e3b3a27da8e56c2d77"
+      }
+    },
+    {
+      "path": "source/resources/assets/launcher/background1.jpg",
+      "original": {
+        "size": 211484,
+        "sha256": "ce16c577f5eb6ed995c874f711e1bee769b70c8437929d2c83852d65001ce2e3"
+      },
+      "mod": {
+        "size": 341996,
+        "sha256": "efa56750a97cb1222737095af35cd39e8953e336a535115035cba76e57afab29"
+      }
+    },
+    {
+      "path": "source/resources/assets/launcher/background2.jpg",
+      "original": {
+        "size": 196238,
+        "sha256": "9144e387822ded174ec662a978e3febad7129e1899fb662793d052babcf33162"
+      },
+      "mod": {
+        "size": 253289,
+        "sha256": "994deb18b5dc9888055316e595baeae3f651250f3ad9694fa8e86df624d8051b"
+      }
+    },
+    {
+      "path": "source/resources/assets/launcher/background3.jpg",
+      "original": {
+        "size": 153075,
+        "sha256": "40d3beb08a4b678952e611bb92fd158a7e434e7ad41cbe29c28d44cca4bb18b2"
+      },
+      "mod": {
+        "size": 285150,
+        "sha256": "25c480cefeff74b96fe53bef1635fb658cbc4039a60c5bc49f0ab8b30e6223fc"
+      }
+    },
+    {
+      "path": "source/resources/assets/launcher/background4.jpg",
+      "original": {
+        "size": 188839,
+        "sha256": "876b627d4357879206415b38d094c5fe3b5fd93dd63a468c3ea1fc4ce1d140c1"
+      },
+      "mod": {
+        "size": 304503,
+        "sha256": "85520a15d2d74fab40558b60019cdb7d79818be1f21b644084ef1ecdd52c411b"
+      }
+    },
+    {
+      "path": "source/resources/assets/touch/atlas.bin",
+      "original": {
+        "size": 42115632,
+        "sha256": "1551d300e1aa5890822acd4c0fd3cba7c41ca062968f1c62fa334e64708d6d92"
+      },
+      "mod": {
+        "size": 23145544,
+        "sha256": "eb7c1be620052156b931d008b47ec9b0130043dc5237c0244f10d2d328a5bcf2"
+      }
+    },
+    {
+      "path": "source/resources/classes.dex",
+      "original": {
+        "size": 554280,
+        "sha256": "3d98dba49a6e965d4c827c6db343d89946ea4870f127af1b66ffdea162a780b6"
+      },
+      "mod": {
+        "size": 624520,
+        "sha256": "0874fcdea8f8d59e4f4a4cb6d943f1e9059c9e60955c692b799af5485131f961"
+      }
+    },
+    {
+      "path": "source/resources/lib/arm64-v8a/libgtav.so",
+      "original": {
+        "size": 71099024,
+        "sha256": "9240eb99338a6b0f7f9e39a0ecf9dda5ca2f3e0125b24d649c8016132054eee7"
+      },
+      "mod": {
+        "size": 70910776,
+        "sha256": "6d15445f460388b3aa7113833d548e38da607e209f6ea6e8528d8e3723c8eb64"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/Achievements.java",
+      "original": {
+        "size": 14497,
+        "sha256": "ef81a65206c53195e895090ab47d50dd5bc117dfd16efa06c3bc02d9219bd1c4"
+      },
+      "mod": {
+        "size": 14565,
+        "sha256": "d160f69356e661f95a145dbaa46266799d268b6ebe8a128c94f7014b99cfb03f"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/AchievementsPage.java",
+      "original": {
+        "size": 6772,
+        "sha256": "720ba5501b84f9d7515af816e98d9ff839cd79c04e0232fecc4bd41a4e541514"
+      },
+      "mod": {
+        "size": 6802,
+        "sha256": "448122b76e6980355b844a64dcd2626626789d8e1a1dc620ddaf683d3bd97599"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/BenchmarkResults.java",
+      "original": {
+        "size": 7258,
+        "sha256": "4a795132dd808c554408949d979b9ad888d927f5b8b5ca9db84b1d918473fa28"
+      },
+      "mod": {
+        "size": 7278,
+        "sha256": "de27ddbe57c9e0916e86cde01110d1ea0e2dcb2fd5a6d1f8692d30ae4d29972d"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/CrashReport.java",
+      "original": {
+        "size": 10225,
+        "sha256": "e4cc6fbe8bec7513c5d28c619656db41bde2b187a9ae79f86a389d2c93c5b3bd"
+      },
+      "mod": {
+        "size": 10298,
+        "sha256": "b66455b4efa52fac80c29e9eed5844400544d302f07dc84f823e99ae9812c5aa"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/DepotDownloader.java",
+      "original": {
+        "size": 26624,
+        "sha256": "38b754f54ae332688f3d794e2cf812d09268e62f5aa12908149e3db87b01d13b"
+      },
+      "mod": {
+        "size": 26674,
+        "sha256": "1aed829e048f9196a2e0d8a77fd8ec6f2ed93b5a050d86eb356692f5eb2c9179"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/DepotState.java",
+      "original": {
+        "size": 4414,
+        "sha256": "bd17ee98a041d2ebcb386008e94cc7741ea694b146cddfe9ca5db8e7909dd0f6"
+      },
+      "mod": {
+        "size": 4483,
+        "sha256": "f709ccd5f521781f8ac5909bdf3e114ad6caf1c34a2d58d5a07c446aaaef67e4"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/GTAVNativeActivity.java",
+      "original": {
+        "size": 49249,
+        "sha256": "9ef267b0993e9f9eaa1de6d0511e77a27ed6a03212b69457f03d72c5bb2dbcf7"
+      },
+      "mod": {
+        "size": 55790,
+        "sha256": "ca4454240464a7d54f399a20a97b5a111a335c2ae646508adf9d371b25f5738f"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/GameImport.java",
+      "original": {
+        "size": 15402,
+        "sha256": "9757a760c2690be8457e8edb2d26b860bbb8724e8558e148e4d133262aaa75fe"
+      },
+      "mod": {
+        "size": 15491,
+        "sha256": "ac16ada521643579a477d2226d405045b34f1435b38b4d6847ac1148f7bca6d5"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/GameRumble.java",
+      "original": {
+        "size": 7273,
+        "sha256": "be43a3275f5771fb2fafc99c99028994e07782543e6c8ab740717daf599fae2d"
+      },
+      "mod": {
+        "size": 7237,
+        "sha256": "93d04a1490c58946ca1522128fbaea6383c8350edb997edba65d0482f946917c"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/GwscClient.java",
+      "original": {
+        "size": 12640,
+        "sha256": "d0fba7c9b28163a9bb3be05b842fd834130b3939f44221022744b5f9da72e924"
+      },
+      "mod": {
+        "size": 12709,
+        "sha256": "ba5af40ae1f2405237fd3971168bd7d7ddfd8c20dcd09089d1f564cbc5ed0c01"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/InstallResult.java",
+      "original": {
+        "size": 2166,
+        "sha256": "8bf43ddb44ace109881eda93a0687fd9ab5c5031431b671e11bb045802304ffe"
+      },
+      "mod": {
+        "size": 2129,
+        "sha256": "5886018232e86ee347a2996125353684ca6ecdcdfec7e060f7ffeb7a8d036c08"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/LauncherActivity.java",
+      "original": {
+        "size": 178517,
+        "sha256": "045b51c5e7b791a48ba1a4411e05fc6028916d6c68414899c7cb907e441e582e"
+      },
+      "mod": {
+        "size": 201349,
+        "sha256": "02e6b9de6e34b579de5827717ebf0ea821f17ed2c614582eda14745b7d1dd8f1"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/MirrorPicker.java",
+      "original": {
+        "size": 10458,
+        "sha256": "53fc297b6613d89a750edae2b286f5fb2ccbaf0425369a59c15f71f6148d3be7"
+      },
+      "mod": {
+        "size": 10608,
+        "sha256": "deaf4517c3f72e136ad74e2a1ccb56885e8a61a8d7fa433aab696755c22cea46"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/Origins.java",
+      "original": {
+        "size": 16610,
+        "sha256": "d73401762267e4b33c177489ed83c00cbd89721dc005d0844f85b2c74a9aa588"
+      },
+      "mod": {
+        "size": 16458,
+        "sha256": "71a853aeb823536acb8763a38d3d14ede258b9297191e59fb34ff185c08c863b"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/ReleaseCheck.java",
+      "original": {
+        "size": 5370,
+        "sha256": "3eefe70b7024a8d8a46fb8d6d728411a4c0df53496f61bc8b0378247922d01ff"
+      },
+      "mod": {
+        "size": 5242,
+        "sha256": "a511328caab6b111ddc8d8e5e845082ec68fe9700cbfeb43edddbd952efd43a9"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/SocialOverlay.java",
+      "original": {
+        "size": 99524,
+        "sha256": "8b59dcb9f1db3b0da3e762de2142a48752719a43b23d638ff6d74e699294732d"
+      },
+      "mod": {
+        "size": 98974,
+        "sha256": "e103fd129a0f7abe3e466f87eca29f691a81a68ee8ca503e40c1819ae34c96ee"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/SocialToasts.java",
+      "original": {
+        "size": 10585,
+        "sha256": "7c8e12b4ebd540104335edc27aa738e4c13a9682e4fdc68b5670b967c59dffce"
+      },
+      "mod": {
+        "size": 10217,
+        "sha256": "40868f98eaab77fc2ac422ed91ed46a2874abe8688e1e2326d1a737a9c2de436"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/SocialWatcher.java",
+      "original": {
+        "size": 8838,
+        "sha256": "d066c812ea7eb1f671e08da68abbac9aed9eabfc1b14f6254460e0500e7c78fd"
+      },
+      "mod": {
+        "size": 8511,
+        "sha256": "8da02a85006676352aba43b080ee2c4d7386fbed75317b7d24af1ae1434202c4"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/TouchOverlay.java",
+      "original": {
+        "size": 73771,
+        "sha256": "c20680a0c88caebe239051a8f7ced1dc90d9ea314a42c19075801d39c2eedb50"
+      },
+      "mod": {
+        "size": 71245,
+        "sha256": "f9aa48b8ae9cf29bf1df85ce106d378288aafe8f9cdc57d521a57078bb475e7a"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/UpdateActivity.java",
+      "original": {
+        "size": 65177,
+        "sha256": "69303c97adfdc725e01fcb8a49e642c115d2fcf2b61c0a4f0a1215ef3447394f"
+      },
+      "mod": {
+        "size": 65374,
+        "sha256": "c69d4ec874c9e990fee570a4d78f9100173c40343ad6f933e7f5185bbe7e7a9d"
+      }
+    },
+    {
+      "path": "source/sources/com/thegwchr/fuzzy/VulkanDrivers.java",
+      "original": {
+        "size": 11411,
+        "sha256": "4df77288b00e26f87beee694a520f086ef6aaecb7bc0c2ea66a28de706d12558"
+      },
+      "mod": {
+        "size": 12287,
+        "sha256": "310e8855968c7d128ca4ad28e988b06385d8f91b16f2fe486776468c385fd4f0"
+      }
+    }
+  ]
+}

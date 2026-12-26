@@ -1,0 +1,12 @@
+package com.openiv.gtavloader;
+
+/* compiled from: D8$$SyntheticClass */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class NSMenuService$$ExternalSyntheticLambda58 implements Runnable {
+    public final /* synthetic */ NSMenuService f$0;
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        this.f$0.lambda$checkVisibilityAndStateAsync$62();
+    }
+}

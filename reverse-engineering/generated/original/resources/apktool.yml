@@ -1,0 +1,29 @@
+version: 2.11.1
+apkFileName: original.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 30
+  targetSdkVersion: 36
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: com.thegwchr.fuzzy
+versionInfo:
+  versionCode: 2
+  versionName: 1.73.0
+sharedLibrary: false
+sparseResources: false
+compactEntries: false
+doNotCompress:
+- arsc
+- dex
+- jpg
+- mp3
+- png
+- so
+- wav
+- assets/build-stamp
+- assets/preload-url

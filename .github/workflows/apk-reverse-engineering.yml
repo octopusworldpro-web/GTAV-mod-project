@@ -58,7 +58,7 @@ jobs:
           echo "$GITHUB_WORKSPACE/tools" >> "$GITHUB_PATH"
       - name: Decompile both APKs
         env:
-          RELEASE_TAG: ${{ inputs.release_tag }}
+          RELEASE_TAG: ${{ inputs.release_tag || 'v1.0.0-beta.1' }}
         shell: bash
         run: |
           set -euo pipefail

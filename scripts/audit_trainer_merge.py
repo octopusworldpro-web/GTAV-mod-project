@@ -39,7 +39,7 @@ def main() -> None:
     service = old.get(TRAINER_PREFIX + "NSMenuService")
     missing_direct = []
     if service:
-        refs = sorted(set(re.findall(r"L([\\w$/]+);", service.read_text(errors="replace"))))
+        refs = sorted(set(re.findall(r"L([\w$/]+);", service.read_text(errors="replace"))))
         missing_direct = [key for key in refs if key.startswith(TRAINER_PREFIX) and key not in new]
     activity = new.get(ACTIVITY_DESC)
     activity_text = activity.read_text(errors="replace") if activity else ""

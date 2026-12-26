@@ -26,10 +26,12 @@ Updated base and old reference were unpacked from the successful reverse-enginee
 - Old Trainer startup is not mode-gated. Do not copy that behavior.
 - No online lock, signature/native integrity check, or game protection bypass.
 
-## OmegA branding pass added
+## OmegA visual branding
 
-- `scripts/apply_omega_branding.py` applies the requested user-facing rename: `NS Trainer` → `OmegA Mod`, compact `NS` badge → `OM`, plus speedometer, wanted-lighting, service, and file-provider labels.
-- The script changes only display text and preserves JNI class names, package names, method names, preference keys, and file paths. A dry-run on the decompiled APK resources changed eight files; targeted legacy display-label scan returned no matches.
+- Only the compact visual `NS` badge in the floating banner changes to `OM`.
+- All other visible wording remains unchanged, including `NS Trainer`, speedometer, wanted-lighting, service, and file-provider labels.
+- `scripts/apply_omega_branding.py` now performs only the exact standalone badge-literal replacement; package/class/JNI identifiers, preference keys, and file paths are untouched.
+- The visual-only script is committed but has not yet been run in a rebuilt APK.
 
 ## Compatibility shims and native gate added
 

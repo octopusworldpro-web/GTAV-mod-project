@@ -46,7 +46,7 @@ def main() -> None:
     missing_methods = [m for m in REQUIRED_ACTIVITY_METHODS if m not in activity_text]
     updated_manifest = (updated / "AndroidManifest.xml").read_text(errors="replace")
     reference_manifest = (reference / "AndroidManifest.xml").read_text(errors="replace")
-    old_banner = any(k.endswith("/NSBanner") for k in old)
+    old_banner = any(k.endswith("NSBanner") for k in old)
     new_banner = any(k.endswith("/NSBanner") for k in new)
     report = {
         "reference_trainer_class_count": len(trainer),

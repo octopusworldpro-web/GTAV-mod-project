@@ -1,53 +1,36 @@
 # OmegA Mod Port Status
 
-Updated base and old reference were unpacked from the successful reverse-engineering artifact on 2026-12-26.
+Updated base and old reference were unpacked from the successful reverse-engineering artifact on 2026-12-26. The exact APK binaries were subsequently staged and SHA-256 verified from GitHub Actions run `51937837066`.
 
-## Verified from decoded APKs
+## Verified APKs
 
-- Updated base: 1.73.0, application ID `com.thegwchr.fuzzy.bootstrap`.
-- Old reference: 1.61.1, same application ID.
-- Updated manifest has no Trainer service declaration and no Sandbox-specific launch component.
-- Old manifest declares `com.openiv.gtavloader.NSMenuService` in process `:game`, plus the Android special-use foreground-service permission/property.
-- Old `GTAVNativeActivity` declares the five `shv*` JNI methods, loads `libshv.so`, and exposes `trainerWindowManager()`.
-- Updated `GTAVNativeActivity` has none of those Trainer methods or service startup calls.
-- Old `NSMenuService.onCreate()` obtains the game window manager through `GTAVNativeActivity.trainerWindowManager()`, then creates the floating overlay.
-- Old activity starts the Trainer on focus without a mode gate. That behavior must not be copied as-is.
-- Old Trainer code references `com.thegwchr.fuzzy.NSFileAccess` and `NSHistory`; neither class exists in the Updated base. The old file-access implementation must not be copied because it performs broad file scans.
-- Updated native engine must remain in place. The two engine binaries differ; the old Trainer bridge can only be considered a candidate pending runtime compatibility checks.
+- Updated base: `original.apk`, 82,319,067 bytes, SHA-256 `e6d2c790aa8540383761635935d954e6c93c4a32d1ab9197ec380f0ff17114d8`.
+- Old Trainer reference: `mod-referace.apk`, 93,682,451 bytes, SHA-256 `a0730c28fc88ddeeb99e4573ad712010adc1770f07101fc18906a565f823607a`.
+- Updated base: version 1.73.0, application ID `com.thegwchr.fuzzy.bootstrap`.
+- Old reference: version 1.61.1, same application ID.
 
-## Integration sequence
+## Verified integration facts
 
-1. Port the Trainer Java/Smali package to `com.omega.gtavmod`, preserving references to the Updated app's `GTAVNativeActivity`.
-2. Add only the Trainer JNI declarations and window-manager accessor to the Updated activity; load the old `libshv.so` against the Updated `libgtav.so` only after static symbol checks.
-3. Add a Sandbox-only service gate. The Trainer must not start on focus in Story Mode by default. Story opt-in must be explicit and independent.
-4. Add a minimal compatibility layer for optional history/file-access calls. No broad scans, save moves, or Story save redirection.
-5. Merge only required Trainer resources and native dependencies; never overwrite Updated `libgtav.so`.
-6. Build, inspect APK contents/signature, and validate launch/service lifecycle before treating the APK as releasable.
+- Reference contains 258 Smali classes under `com.openiv.gtavloader`.
+- Updated manifest has no Trainer service declaration; reference declares `com.openiv.gtavloader.NSMenuService` in process `:game`.
+- Updated `GTAVNativeActivity` must retain its JNI identity. Trainer bridge calls into this activity for the game window manager.
+- Reference Trainer depends on `com.thegwchr.fuzzy.NSHistory` and `NSFileAccess`, both absent from Updated.
+- Reference includes `libshv.so`, `libnsspeednative.so`, and `libopeniv.so`; Updated does not.
+- The Updated and reference `libgtav.so` binaries differ. Updated `libgtav.so` must never be replaced.
+
+## Unsafe legacy behavior excluded
+
+- Reference `NSFileAccess.apply()` scans user/game directories and changes read/write permissions on selected save/config files. Do not port it.
+- Reference `NSApplication` performs a one-time import of bundled saves. Do not port it.
+- Old Trainer startup is not mode-gated. Do not copy that behavior.
+- No online lock, signature/native integrity check, or game protection bypass.
+
+## Existing safety scaffold
+
+- `omega-port/src/main/java/com/omega/gtavmod/TrainerLaunchPolicy.java`: Story default OFF, Sandbox default ON, online sessions denied.
+- `omega-port/src/main/java/com/omega/gtavmod/SandboxSaveIsolation.java`: canonical path containment; rejects traversal and overlapping roots.
+- `omega-port/src/test/java/com/omega/gtavmod/OmegAIntegrationSelfTest.java`: self-test passed for launch defaults, online denial, path containment, traversal rejection, and root separation.
 
 ## Current completion state
 
-This is an evidence-backed port plan, not a completed APK. No modified APK has been built, signed, installed, or gameplay-tested yet. The decompiled artifact remains the source for the next implementation pass.
-
-
-## OmegA integration work branch update (2026-12-26)
-
-A separate branch, `omega-integration-work`, was created from `reverse-engineering` to stage implementation without changing the analysis branch.
-
-### Added and locally verified
-
-- `omega-port/src/main/java/com/omega/gtavmod/TrainerLaunchPolicy.java`: Story default OFF, Sandbox default ON, and online sessions always deny Trainer startup.
-- `omega-port/src/main/java/com/omega/gtavmod/SandboxSaveIsolation.java`: canonical-path containment for Sandbox save files; rejects traversal and overlapping Story/Sandbox roots; does not move or modify Story saves.
-- `omega-port/src/test/java/com/omega/gtavmod/OmegAIntegrationSelfTest.java`: self-test covering launch defaults, online denial, Sandbox containment, traversal rejection, and root separation.
-- `omega-port/README.md`: integration gates and remaining blockers.
-
-The two Java helpers and a local harness compiled with Java 21 and passed: launch defaults, online denial, Sandbox path containment, traversal rejection, and Story/Sandbox root separation.
-
-### Verified blocker
-
-The downloaded 167 MiB reverse-engineering artifact contains decoded source/resource trees and analysis reports, but no `.apk` file. The current execution environment also has no `apktool`, `aapt2`, or `apksigner`, and outbound DNS is unavailable, so the Android build toolchain cannot be installed here. The helpers are not yet wired into the APK. No APK has been rebuilt, signed, installed, or gameplay-tested.
-
-### Next required inputs/actions
-
-- Supply the exact Updated 1.73.0 APK binary (the artifact is not the APK) or a buildable original project, plus a working Android SDK/Apktool build environment.
-- Integrate the helper policy into the Updated launcher/activity/service, port the JNI-dependent Trainer classes with compatibility shims, and verify on a device.
-- Rotate the exposed signing identity and store replacement signing credentials outside the public repository before release.
+The APK binaries are available and static port analysis is complete. Trainer integration into Updated is still in progress: no modified APK has been built, signed, installed, or gameplay-tested. Next work is a controlled class/resource/native merge, safe compatibility shims, mode-gated service startup, and DEX/resource/native verification. Signing credentials exposed in the public repository must be rotated and kept outside the repository before release.

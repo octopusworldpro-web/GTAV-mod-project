@@ -33,6 +33,7 @@ jobs:
             omega-port/src/main/java/com/omega/gtavmod/TrainerLaunchPolicy.java \
             omega-port/src/main/java/com/omega/gtavmod/SandboxSaveIsolation.java \
             omega-port/src/main/java/com/omega/gtavmod/NativeTrainerBridge.java \
+            omega-port/src/main/java/com/omega/gtavmod/TrainerRuntimeGate.java \
             omega-port/src/test/java/com/omega/gtavmod/OmegAIntegrationSelfTest.java
       - name: Run safety tests
         run: java -cp build/omega-test-classes com.omega.gtavmod.OmegAIntegrationSelfTest

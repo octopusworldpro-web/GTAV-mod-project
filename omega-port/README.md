@@ -1,26 +1,24 @@
 # OmegA Mod integration scaffold
 
-This branch contains the first isolated, build-independent safety layer for the Trainer port.
+This branch contains the first isolated safety layer and the verified APK port audit.
 
-## Implemented here
+## Implemented and verified
 
-- TrainerLaunchPolicy: Story defaults OFF, Sandbox defaults ON; online sessions are always denied.
-- SandboxSaveIsolation: resolves a save filename under a dedicated Sandbox directory, rejects traversal, canonicalizes paths, and rejects overlapping Story/Sandbox roots.
-- These helpers do not modify Story saves or bypass native/online checks.
+- `TrainerLaunchPolicy`: Story defaults OFF, Sandbox defaults ON; online sessions are always denied.
+- `SandboxSaveIsolation`: canonical-path containment for Sandbox saves; rejects traversal and overlapping Story/Sandbox roots.
+- Java self-test passed for defaults, online denial, Sandbox containment, traversal rejection, and Story/Sandbox root separation.
+- Both release APK binaries were staged from GitHub Actions and SHA-256 verified. See [PORT-AUDIT.md](PORT-AUDIT.md).
 
-## Not integrated or release-ready yet
+## Current integration status
 
-The current reverse-engineering artifact contains decoded APK trees, not the original APK binary. It also does not include the Android build tools/framework package needed to rebuild this APK in the current environment. The helper classes must be wired into the actual Updated launcher/activity/service and exercised on-device before release.
+The 1.73.0 Updated APK and 1.61.1 Trainer reference are now available for static analysis. The reference contains 258 Trainer Smali classes, but depends on legacy classes and native libraries absent from Updated. Its old file-access helper changes permissions on save/config files, and its Application class can import bundled saves. Neither behavior will be copied.
 
-The old Trainer depends on JNI symbols and classes from the previous APK. Keep com.thegwchr.fuzzy.GTAVNativeActivity JNI compatibility intact; do not blindly rename JNI-bound classes. Preserve the Updated libgtav.so.
+The Trainer is **not yet integrated** into the Updated APK. No modified APK has been built, signed, installed, or gameplay-tested. Do not treat this scaffold as a release.
 
 ## Required integration gates
 
-1. Obtain the exact Updated 1.73.0 APK binary and matching Android build environment.
-2. Port Trainer classes/resources to com.omega.gtavmod, retaining compatibility shims where native JNI names require them.
-3. Wire mode selection and preferences into the Updated launcher; do not transplant the old launcher wholesale.
-4. Start the overlay only when TrainerLaunchPolicy.mayStart(...) permits it.
-5. Resolve Sandbox saves through SandboxSaveIsolation; never redirect Story paths.
-6. Build, inspect manifest/DEX/native libraries, sign with a newly protected key, install, and test Story/Sandbox/online behavior.
-
-No APK produced by this scaffold should be treated as a release.
+1. Port Trainer classes to `com.omega.gtavmod`, preserving the Updated app ID and JNI-bound `com.thegwchr.fuzzy.GTAVNativeActivity` identity.
+2. Add narrow compatibility shims; do not copy broad file scans, chmod operations, save imports, or Story save redirection.
+3. Merge only required resources and Trainer native dependencies. Never replace Updated `libgtav.so`.
+4. Wire explicit mode gating: Story OFF by default, Sandbox ON by default, online always denied.
+5. Build, inspect manifest/DEX/resources/native symbols, sign with a rotated key stored outside the public repository, and test on-device.

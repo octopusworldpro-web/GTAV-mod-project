@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Apply OmegA Mod user-facing branding without renaming JNI/API identifiers.
+"""Change only the compact visual NS badge to OM.
 
+All other NS wording, labels, identifiers, package names, JNI symbols,
+preference keys, and file paths are intentionally preserved.
 Usage: python3 scripts/apply_omega_branding.py <decoded-apk-root>
-Only exact display-string literals are changed. Class names, package names,
-method names, preference keys, file paths, and JNI symbols are deliberately
-left unchanged.
 """
 from pathlib import Path
 import sys
@@ -16,26 +15,8 @@ root = Path(sys.argv[1]).resolve()
 if not root.is_dir():
     raise SystemExit(f"not a directory: {root}")
 
-replacements = {
-    '"NS Trainer"': '"OmegA Mod"',
-    '"NS Trainer Files"': '"OmegA Mod Files"',
-    '"Not an exposed NS Trainer document"': '"Not an exposed OmegA Mod document"',
-    '"NS Speedometer"': '"OM Speedometer"',
-    '"NS Wanted Lighting"': '"OM Wanted Lighting"',
-    '"NS SERVICE"': '"OM SERVICE"',
-    '"Custom NS"': '"Custom OM"',
-    '"Could not prepare NS gameconfig"': '"Could not prepare OM gameconfig"',
-    # Compact badge shown in the floating notification/banner.
-    '"NS"': '"OM"',
-    "NS Trainer Files": "OmegA Mod Files",
-    "NS Trainer": "OmegA Mod",
-    "NS Speedometer": "OM Speedometer",
-    "NS Wanted Lighting": "OM Wanted Lighting",
-    "NS SERVICE": "OM SERVICE",
-    "Custom NS": "Custom OM",
-    "Could not prepare NS gameconfig": "Could not prepare OM gameconfig",
-    "Not an exposed NS Trainer document": "Not an exposed OmegA Mod document",
-}
+# The standalone two-letter badge in the floating visual banner only.
+replacements = {'"NS"': '"OM"'}
 
 extensions = {".java", ".smali", ".xml"}
 changed = []

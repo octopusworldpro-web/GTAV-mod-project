@@ -1,5 +1,10 @@
 name: APK Reverse Engineering
 on:
+  push:
+    branches: [reverse-engineering]
+    paths:
+      - '.github/workflows/apk-reverse-engineering.yml'
+      - 'scripts/**'
   workflow_dispatch:
     inputs:
       release_tag:

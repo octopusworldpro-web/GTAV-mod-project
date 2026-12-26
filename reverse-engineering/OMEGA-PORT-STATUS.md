@@ -26,6 +26,11 @@ Updated base and old reference were unpacked from the successful reverse-enginee
 - Old Trainer startup is not mode-gated. Do not copy that behavior.
 - No online lock, signature/native integrity check, or game protection bypass.
 
+## OmegA branding pass added
+
+- `scripts/apply_omega_branding.py` applies the requested user-facing rename: `NS Trainer` → `OmegA Mod`, compact `NS` badge → `OM`, plus speedometer, wanted-lighting, service, and file-provider labels.
+- The script changes only display text and preserves JNI class names, package names, method names, preference keys, and file paths. A dry-run on the decompiled APK resources changed eight files; targeted legacy display-label scan returned no matches.
+
 ## Compatibility shims and native gate added
 
 - `omega-port/compat/src/main/java/com/thegwchr/fuzzy/NSFileAccess.java`: no-op implementations for legacy calls; no directory scan or chmod.

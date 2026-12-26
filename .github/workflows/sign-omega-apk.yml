@@ -1,0 +1,85 @@
+name: Sign OmegA Mod APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Release tag containing the unsigned APK"
+        required: true
+        default: "v1.0.0-beta.1"
+      unsigned_asset:
+        description: "Exact unsigned APK asset filename in that release"
+        required: true
+        default: "unsigned.apk"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: omega-apk-signing
+  cancel-in-progress: false
+
+jobs:
+  sign:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout signing configuration
+        uses: actions/checkout@v4
+        with:
+          ref: reverse-engineering
+
+      - name: Validate signing secrets
+        shell: bash
+        env:
+          KEYSTORE_B64: ${{ secrets.OMEGA_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.OMEGA_KEYSTORE_PASSWORD }}
+        run: |
+          set -euo pipefail
+          test -n "$KEYSTORE_B64" || { echo "::error::Add OMEGA_KEYSTORE_BASE64 in repository Actions secrets"; exit 1; }
+          test -n "$KEYSTORE_PASSWORD" || { echo "::error::Add OMEGA_KEYSTORE_PASSWORD in repository Actions secrets"; exit 1; }
+
+      - name: Install Android APK signing tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y apksigner
+
+      - name: Download unsigned APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          UNSIGNED_ASSET: ${{ inputs.unsigned_asset }}
+        run: |
+          set -euo pipefail
+          mkdir -p work/input work/output
+          gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$UNSIGNED_ASSET" --dir work/input
+          test -s "work/input/$UNSIGNED_ASSET"
+
+      - name: Decode signing key and sign APK
+        shell: bash
+        env:
+          KEYSTORE_B64: ${{ secrets.OMEGA_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.OMEGA_KEYSTORE_PASSWORD }}
+          UNSIGNED_ASSET: ${{ inputs.unsigned_asset }}
+        run: |
+          set -euo pipefail
+          printf '%s' "$KEYSTORE_B64" | base64 --decode > "$RUNNER_TEMP/omega-mod-release.jks"
+          chmod 600 "$RUNNER_TEMP/omega-mod-release.jks"
+          keytool -list -keystore "$RUNNER_TEMP/omega-mod-release.jks" -storepass "$KEYSTORE_PASSWORD" -alias omega-mod >/dev/null
+          apksigner sign \
+            --ks "$RUNNER_TEMP/omega-mod-release.jks" \
+            --ks-key-alias omega-mod \
+            --ks-pass env:KEYSTORE_PASSWORD \
+            --key-pass env:KEYSTORE_PASSWORD \
+            --out "work/output/$UNSIGNED_ASSET" \
+            "work/input/$UNSIGNED_ASSET"
+          apksigner verify --verbose --print-certs "work/output/$UNSIGNED_ASSET"
+          sha256sum "work/output/$UNSIGNED_ASSET" | tee work/output/SHA256SUMS.txt
+
+      - name: Upload signed APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: omega-mod-signed-apk
+          path: work/output/
+          if-no-files-found: error
+          retention-days: 30

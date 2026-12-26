@@ -78,7 +78,7 @@ jobs:
           python3 scripts/compare_apks.py reverse-engineering/generated/original reverse-engineering/generated/mod reverse-engineering/generated/analysis/comparison.json
           python3 scripts/compare_apks.py --summary reverse-engineering/generated/analysis/comparison.json > reverse-engineering/generated/analysis/comparison-summary.md
       - name: Commit generated source in safe batches
-        if: inputs.commit_generated_sources != false
+        if: ${{ github.event_name == 'push' || inputs.commit_generated_sources }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

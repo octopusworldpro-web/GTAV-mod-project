@@ -9,7 +9,7 @@ This branch contains the safety layer, verified APK audit, source inventory, and
 - Java self-test passed for defaults, online denial, Sandbox containment, traversal rejection, and Story/Sandbox root separation.
 - Both release APK binaries were staged from GitHub Actions and SHA-256 verified.
 - No-op `NSFileAccess` and `NSHistory` compatibility shims are added under `omega-port/compat`; they do not scan directories, change permissions, or clear history.
-- `scripts/apply_omega_branding.py` changes only the standalone `NS` badge literal inside `NSBanner.smali` to `OM`; dry-run confirmed `NS SERVICE` and other wording remain unchanged. The visual-only build workflow does not integrate the Trainer.
+- `scripts/apply_omega_branding.py` changes only the standalone `NS` badge literal inside the reference `NSBanner.smali` to `OM`; a dry-run confirmed `NS SERVICE` and other wording remain unchanged. The Updated APK has no `NSBanner` class, so this patch cannot be built into Updated until the Trainer overlay itself is integrated.
 - `NativeTrainerBridge` now fails closed unless a version-specific verified adapter is installed; the legacy `NSNativeSpeed` JNI class is inert and no longer loads the unverified native library. See [NATIVE-COMPATIBILITY.md](NATIVE-COMPATIBILITY.md).
 - Exact reference source inventory is documented in [SOURCE-INVENTORY-AND-MERGE-GATES.md](SOURCE-INVENTORY-AND-MERGE-GATES.md): 258 Smali files (252 executable classes plus six generated R classes), with package and app-dependency breakdown.
 
